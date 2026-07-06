@@ -58,12 +58,12 @@ Create `tests/fixtures/live-slice-basic-plan.json`:
         {
           "line_id": "L000003",
           "role": "hook",
-          "mask_ranges": [[0, 2], [17, 19]]
+          "mask_ranges": [[0, 2], [14, 16]]
         },
         {
           "line_id": "L000001",
           "role": "support",
-          "mask_ranges": [[0, 1], [5, 7], [11, 13]]
+          "mask_ranges": [[0, 1], [8, 10]]
         }
       ]
     }

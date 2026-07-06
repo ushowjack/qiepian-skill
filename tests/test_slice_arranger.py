@@ -42,3 +42,12 @@ class SliceArrangerTests(unittest.TestCase):
     def test_parse_transcript_rejects_unparseable_lines(self):
         with self.assertRaisesRegex(ValueError, "invalid timestamp line"):
             parse_transcript("这不是时间戳行")
+
+    def test_render_output_reorders_lines_and_masks_by_ranges(self):
+        source = (FIXTURES / "live-slice-basic-input.txt").read_text(encoding="utf-8")
+        plan = load_plan((FIXTURES / "live-slice-basic-plan.json").read_text(encoding="utf-8"))
+        expected = (FIXTURES / "live-slice-basic-expected.txt").read_text(encoding="utf-8")
+
+        output = render_output(source, plan)
+
+        self.assertEqual(output, expected)

@@ -112,11 +112,94 @@ def detect_fillers(text: str) -> list[MaskCandidate]:
 
 
 def load_plan(raw_json: str) -> dict[str, Any]:
-    raise NotImplementedError
+    try:
+        plan = json.loads(raw_json)
+    except json.JSONDecodeError as exc:
+        raise ValueError(f"plan is not valid JSON: {exc}") from exc
+    if not isinstance(plan, dict):
+        raise ValueError("plan root must be an object")
+    clips = plan.get("clips")
+    if not isinstance(clips, list) or not clips:
+        raise ValueError("plan.clips must be a non-empty array")
+    return plan
+
+
+def _records_by_id(source_text: str) -> dict[str, TranscriptLine]:
+    return {record.line_id: record for record in parse_transcript(source_text)}
+
+
+def _normalize_ranges(raw_ranges: Any, text_length: int) -> list[tuple[int, int]]:
+    if raw_ranges is None:
+        return []
+    if not isinstance(raw_ranges, list):
+        raise ValueError("mask_ranges must be an array")
+
+    normalized: list[tuple[int, int]] = []
+    for raw_range in raw_ranges:
+        if (
+            not isinstance(raw_range, list)
+            or len(raw_range) != 2
+            or not isinstance(raw_range[0], int)
+            or not isinstance(raw_range[1], int)
+        ):
+            raise ValueError(f"invalid mask range: {raw_range!r}")
+        start, end = raw_range
+        if start < 0 or end > text_length or start >= end:
+            raise ValueError(f"mask range out of bounds: {raw_range!r}")
+        normalized.append((start, end))
+
+    normalized.sort()
+    previous_end = -1
+    for start, end in normalized:
+        if start < previous_end:
+            raise ValueError("mask ranges must not overlap")
+        previous_end = end
+    return normalized
+
+
+def _render_body(text: str, ranges: list[tuple[int, int]]) -> str:
+    chars = list(text)
+    for start, end in ranges:
+        for index in range(start, end):
+            chars[index] = "-"
+    return "".join(chars)
 
 
 def render_output(source_text: str, plan: dict[str, Any]) -> str:
-    raise NotImplementedError
+    records = _records_by_id(source_text)
+    lines: list[str] = []
+    used_ids: set[str] = set()
+
+    for raw_clip in plan["clips"]:
+        if not isinstance(raw_clip, dict):
+            raise ValueError("each clip must be an object")
+        title = raw_clip.get("title")
+        if not isinstance(title, str) or not title.strip():
+            raise ValueError("clip.title must be a non-empty string")
+        items = raw_clip.get("items")
+        if not isinstance(items, list) or not items:
+            raise ValueError("clip.items must be a non-empty array")
+
+        if lines:
+            lines.append("")
+        lines.append(f"#{title.strip()}")
+
+        for raw_item in items:
+            if not isinstance(raw_item, dict):
+                raise ValueError("clip item must be an object")
+            line_id = raw_item.get("line_id")
+            if not isinstance(line_id, str) or line_id not in records:
+                raise ValueError(f"unknown line_id: {line_id!r}")
+            if line_id in used_ids:
+                raise ValueError(f"duplicate line_id: {line_id}")
+            used_ids.add(line_id)
+
+            record = records[line_id]
+            ranges = _normalize_ranges(raw_item.get("mask_ranges", []), len(record.text))
+            body = _render_body(record.text, ranges)
+            lines.append(f"{record.timestamp} {body}")
+
+    return "\n".join(lines) + "\n"
 
 
 def validate_output(source_text: str, output_text: str) -> None:

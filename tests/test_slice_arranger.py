@@ -38,3 +38,7 @@ class SliceArrangerTests(unittest.TestCase):
                 (11, 13, "对吧", "hard_filler"),
             ],
         )
+
+    def test_parse_transcript_rejects_unparseable_lines(self):
+        with self.assertRaisesRegex(ValueError, "invalid timestamp line"):
+            parse_transcript("这不是时间戳行")

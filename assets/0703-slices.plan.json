@@ -1,0 +1,3199 @@
+{
+  "clips": [
+    {
+      "title": "大跌后别问统一答案",
+      "items": [
+        {
+          "line_id": "L000496",
+          "role": "hook",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000497",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000498",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000499",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000500",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000501",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000502",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000503",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000504",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000505",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000506",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000507",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000508",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000509",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000510",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000511",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000512",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000513",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000514",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000515",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000516",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000517",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000518",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000519",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000520",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000521",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000522",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000523",
+          "role": "close",
+          "mask_ranges": []
+        }
+      ]
+    },
+    {
+      "title": "老登高切低先看数据",
+      "items": [
+        {
+          "line_id": "L000169",
+          "role": "hook",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000170",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000171",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000172",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000173",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000174",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000175",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000176",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000177",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000187",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000188",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000189",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000190",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000191",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000192",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000193",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000194",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000195",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000196",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000197",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000198",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000199",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000200",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000201",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000202",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000203",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000204",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000232",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000233",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000234",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000235",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000236",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000237",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000238",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000239",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000240",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000241",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000242",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000243",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000244",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000245",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000246",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000247",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000259",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000260",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000261",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000262",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000263",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000264",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000265",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000266",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000267",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000268",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000269",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000270",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000271",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000272",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000273",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000274",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000275",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000276",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000277",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000278",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000279",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000280",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000281",
+          "role": "close",
+          "mask_ranges": []
+        }
+      ]
+    },
+    {
+      "title": "AI大跌导火索",
+      "items": [
+        {
+          "line_id": "L000576",
+          "role": "hook",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000577",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000578",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000579",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000580",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000581",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000582",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000583",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000584",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000585",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000586",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000587",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000588",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000589",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000590",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000591",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000592",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000593",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000594",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000595",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000649",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000650",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000651",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000652",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000653",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000654",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000655",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000656",
+          "role": "close",
+          "mask_ranges": []
+        }
+      ]
+    },
+    {
+      "title": "AI行情真正看资本开支",
+      "items": [
+        {
+          "line_id": "L000601",
+          "role": "hook",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000602",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000603",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000604",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000605",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000606",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000607",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000608",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000609",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000610",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000611",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000612",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000613",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000671",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000672",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000673",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000674",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000675",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000676",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000677",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000678",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000679",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000680",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000681",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000682",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000683",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000684",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000685",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000686",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000687",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000688",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000689",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000690",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000691",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000692",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000693",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000694",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000695",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000696",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000697",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000698",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000699",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000700",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000701",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000702",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000703",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000704",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000705",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000722",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000723",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000724",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000725",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000726",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000727",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000728",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000729",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000730",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000731",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000732",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000739",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000740",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000741",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000742",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000743",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000744",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000745",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000746",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000747",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000748",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000749",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000750",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000751",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000752",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000753",
+          "role": "close",
+          "mask_ranges": []
+        }
+      ]
+    },
+    {
+      "title": "买AI先看五层位置",
+      "items": [
+        {
+          "line_id": "L000923",
+          "role": "hook",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000924",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000925",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000926",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000927",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000928",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000929",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000930",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000931",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000932",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000933",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000934",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000935",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000936",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000937",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000938",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000939",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000940",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000941",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000942",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000943",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000944",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000945",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000946",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000947",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000948",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000949",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000950",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000951",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000952",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000953",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000954",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000955",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000956",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000957",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000958",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000959",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000960",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000961",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000962",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000963",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000964",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000965",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000966",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000967",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000968",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000969",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000970",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000971",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000972",
+          "role": "close",
+          "mask_ranges": []
+        }
+      ]
+    },
+    {
+      "title": "应用和模型还没真赚钱",
+      "items": [
+        {
+          "line_id": "L000979",
+          "role": "hook",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000980",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000981",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000982",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000983",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000984",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000985",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000986",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000987",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000988",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000989",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000990",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000991",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000992",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000993",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000994",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000995",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000996",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000997",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000998",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L000999",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001000",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001001",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001002",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001003",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001004",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001005",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001006",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001007",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001008",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001009",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001010",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001011",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001012",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001013",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001014",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001015",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001016",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001017",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001018",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001019",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001020",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001021",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001022",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001023",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001024",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001025",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001026",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001027",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001028",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001029",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001030",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001031",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001040",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001041",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001042",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001043",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001044",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001045",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001046",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001047",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001048",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001049",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001050",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001051",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001052",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001053",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001054",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001055",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001056",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001057",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001058",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001059",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001060",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001061",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001062",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001063",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001064",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001065",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001066",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001067",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001068",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001069",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001070",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001071",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001072",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001073",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001074",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001075",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001076",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001077",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001078",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001079",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001080",
+          "role": "close",
+          "mask_ranges": []
+        }
+      ]
+    },
+    {
+      "title": "云巨头现金流折旧压力",
+      "items": [
+        {
+          "line_id": "L001087",
+          "role": "hook",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001088",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001089",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001090",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001091",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001092",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001093",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001094",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001095",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001096",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001097",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001098",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001099",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001100",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001101",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001102",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001103",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001104",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001105",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001106",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001107",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001108",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001109",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001110",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001111",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001112",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001113",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001114",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001115",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001116",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001117",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001118",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001119",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001120",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001121",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001122",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001123",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001124",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001125",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001126",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001127",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001128",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001129",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001130",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001131",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001132",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001133",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001134",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001135",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001136",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001137",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001138",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001139",
+          "role": "close",
+          "mask_ranges": []
+        }
+      ]
+    },
+    {
+      "title": "算力租赁服务器组装避坑",
+      "items": [
+        {
+          "line_id": "L001149",
+          "role": "hook",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001150",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001151",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001152",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001153",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001154",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001155",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001156",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001157",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001158",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001159",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001160",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001161",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001162",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001163",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001164",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001165",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001166",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001167",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001168",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001169",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001170",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001171",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001172",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001173",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001174",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001175",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001176",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001177",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001178",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001179",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001180",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001181",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001182",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001183",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001184",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001185",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001195",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001196",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001197",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001198",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001199",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001200",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001201",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001202",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001203",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001204",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001205",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001206",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001207",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001208",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001209",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001210",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001211",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001212",
+          "role": "close",
+          "mask_ranges": []
+        }
+      ]
+    },
+    {
+      "title": "存储周期和名义资本开支",
+      "items": [
+        {
+          "line_id": "L001250",
+          "role": "hook",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001251",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001252",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001253",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001254",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001255",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001256",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001257",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001258",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001259",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001260",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001261",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001262",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001263",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001264",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001265",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001266",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001267",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001268",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001269",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001270",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001271",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001272",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001273",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001274",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001275",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001276",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001277",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001278",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001279",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001280",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001281",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001282",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001283",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001284",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001289",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001290",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001291",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001292",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001293",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001294",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001295",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001296",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001297",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001298",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001299",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001300",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001301",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001302",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001303",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001304",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001305",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001306",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001307",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001308",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001309",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001310",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001311",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001312",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001313",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001314",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001315",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001316",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001317",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001318",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001319",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001320",
+          "role": "close",
+          "mask_ranges": []
+        }
+      ]
+    },
+    {
+      "title": "财报季交易拥挤长新",
+      "items": [
+        {
+          "line_id": "L001394",
+          "role": "hook",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001395",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001396",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001397",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001398",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001399",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001400",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001401",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001402",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001403",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001404",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001405",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001406",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001407",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001408",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001409",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001410",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001411",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001412",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001413",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001414",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001415",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001416",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001417",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001418",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001419",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001420",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001421",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001422",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001423",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001424",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001425",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001426",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001427",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001428",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001429",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001430",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001431",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001432",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001433",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001434",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001435",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001436",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001437",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001438",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001439",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001440",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001441",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001442",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001443",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001444",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001445",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001446",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001451",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001452",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001453",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001454",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001455",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001456",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001457",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001458",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001459",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001460",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001461",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001462",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001463",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001464",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001465",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001466",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001467",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001468",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001469",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001470",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001471",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001472",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001473",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001474",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001475",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001476",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001477",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001478",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001479",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001480",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001481",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001482",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001483",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001484",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001485",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001486",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001487",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001488",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001489",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001490",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001491",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001492",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001493",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001494",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001495",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001496",
+          "role": "close",
+          "mask_ranges": []
+        }
+      ]
+    },
+    {
+      "title": "慢慢变富先少踩坑",
+      "items": [
+        {
+          "line_id": "L001556",
+          "role": "hook",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001557",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001558",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001559",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001560",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001561",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001562",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001581",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001582",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001583",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001584",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001585",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001586",
+          "role": "body",
+          "mask_ranges": []
+        },
+        {
+          "line_id": "L001587",
+          "role": "close",
+          "mask_ranges": []
+        }
+      ]
+    }
+  ]
+}

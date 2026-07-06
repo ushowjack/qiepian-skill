@@ -1,0 +1,7 @@
+interface:
+  display_name: "Live Slice Arranger"
+  short_description: "Arrange timestamped livestream text into validated slices."
+  default_prompt: "Use $live-slice-arranger to turn my timestamped livestream transcript into validated short-video slice output."
+
+policy:
+  allow_implicit_invocation: true

@@ -112,3 +112,28 @@ class SliceArrangerCliTests(unittest.TestCase):
         )
 
         self.assertEqual(completed.stdout, "ok\n")
+
+
+class SkillBundleSyncTests(unittest.TestCase):
+    def test_repo_local_skill_resources_are_synced(self):
+        synced_paths = [
+            "scripts/slice_arranger.py",
+            "references/input-template.md",
+            "references/plan-schema.md",
+            "references/output-contract.md",
+            "references/style-guide.md",
+            "references/filler-dictionary.md",
+            "assets/sample-transcript.md",
+            "assets/good-examples.md",
+            "assets/bad-examples.md",
+        ]
+
+        for relative_path in synced_paths:
+            with self.subTest(relative_path=relative_path):
+                source = Path(relative_path)
+                bundled = Path(".agents/skills/live-slice-arranger") / relative_path
+                self.assertEqual(
+                    bundled.read_bytes(),
+                    source.read_bytes(),
+                    f"{bundled} is out of sync with {source}",
+                )

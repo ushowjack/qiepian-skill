@@ -1,0 +1,19 @@
+{
+  "clips": [
+    {
+      "title": "判断力才是差距",
+      "items": [
+        {
+          "line_id": "L000003",
+          "role": "hook",
+          "mask_ranges": [[0, 2], [17, 19]]
+        },
+        {
+          "line_id": "L000001",
+          "role": "support",
+          "mask_ranges": [[0, 1], [5, 7], [11, 13]]
+        }
+      ]
+    }
+  ]
+}

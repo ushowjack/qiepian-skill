@@ -1,0 +1,40 @@
+from pathlib import Path
+import unittest
+
+from scripts.slice_arranger import (
+    detect_fillers,
+    load_plan,
+    parse_transcript,
+    render_output,
+    validate_output,
+)
+
+
+FIXTURES = Path(__file__).parent / "fixtures"
+
+
+class SliceArrangerTests(unittest.TestCase):
+    def test_parse_transcript_assigns_stable_ids_and_preserves_text(self):
+        text = (FIXTURES / "live-slice-basic-input.txt").read_text(encoding="utf-8")
+
+        records = parse_transcript(text)
+
+        self.assertEqual([record.line_id for record in records], ["L000001", "L000002", "L000003"])
+        self.assertEqual(records[0].timestamp, "00:14.580 - 00:26.900")
+        self.assertEqual(records[0].text, "嗯我觉得这个地方其实特别关键")
+        self.assertEqual(records[2].text, "这个不是技巧问题是判断力问题对吧")
+
+    def test_detect_fillers_uses_longest_first_candidates(self):
+        text = "嗯嗯就是说然后这个问题对吧"
+        candidates = detect_fillers(text)
+
+        self.assertEqual(
+            [(candidate.start, candidate.end, candidate.text, candidate.kind) for candidate in candidates],
+            [
+                (0, 2, "嗯嗯", "hard_filler"),
+                (2, 5, "就是说", "hard_filler"),
+                (5, 7, "然后", "soft_filler"),
+                (7, 9, "这个", "soft_filler"),
+                (11, 13, "对吧", "hard_filler"),
+            ],
+        )

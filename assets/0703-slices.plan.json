@@ -6,17 +6,40 @@
         {
           "line_id": "L000496",
           "role": "hook",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
         },
         {
           "line_id": "L000497",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              7,
+              8
+            ]
+          ]
         },
         {
           "line_id": "L000498",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              14,
+              15
+            ]
+          ]
         },
         {
           "line_id": "L000499",
@@ -81,7 +104,12 @@
         {
           "line_id": "L000511",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              10,
+              13
+            ]
+          ]
         },
         {
           "line_id": "L000512",
@@ -136,7 +164,12 @@
         {
           "line_id": "L000522",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              24,
+              25
+            ]
+          ]
         },
         {
           "line_id": "L000523",
@@ -156,12 +189,22 @@
         {
           "line_id": "L000170",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              13,
+              14
+            ]
+          ]
         },
         {
           "line_id": "L000171",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              13,
+              15
+            ]
+          ]
         },
         {
           "line_id": "L000172",
@@ -186,7 +229,12 @@
         {
           "line_id": "L000176",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              26,
+              27
+            ]
+          ]
         },
         {
           "line_id": "L000177",
@@ -201,7 +249,12 @@
         {
           "line_id": "L000188",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              28,
+              29
+            ]
+          ]
         },
         {
           "line_id": "L000189",
@@ -226,17 +279,32 @@
         {
           "line_id": "L000193",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              18,
+              19
+            ]
+          ]
         },
         {
           "line_id": "L000194",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000195",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000196",
@@ -261,12 +329,22 @@
         {
           "line_id": "L000200",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000201",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              10,
+              11
+            ]
+          ]
         },
         {
           "line_id": "L000202",
@@ -281,7 +359,12 @@
         {
           "line_id": "L000204",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000232",
@@ -291,17 +374,40 @@
         {
           "line_id": "L000233",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              4,
+              5
+            ],
+            [
+              29,
+              30
+            ]
+          ]
         },
         {
           "line_id": "L000234",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              11,
+              13
+            ]
+          ]
         },
         {
           "line_id": "L000235",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              22,
+              23
+            ]
+          ]
         },
         {
           "line_id": "L000236",
@@ -311,7 +417,12 @@
         {
           "line_id": "L000237",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000238",
@@ -321,7 +432,12 @@
         {
           "line_id": "L000239",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              8,
+              9
+            ]
+          ]
         },
         {
           "line_id": "L000240",
@@ -331,27 +447,60 @@
         {
           "line_id": "L000241",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000242",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              16,
+              17
+            ],
+            [
+              18,
+              19
+            ]
+          ]
         },
         {
           "line_id": "L000243",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              9,
+              10
+            ],
+            [
+              13,
+              14
+            ]
+          ]
         },
         {
           "line_id": "L000244",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              19,
+              20
+            ]
+          ]
         },
         {
           "line_id": "L000245",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              2
+            ]
+          ]
         },
         {
           "line_id": "L000246",
@@ -376,7 +525,12 @@
         {
           "line_id": "L000261",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              10,
+              11
+            ]
+          ]
         },
         {
           "line_id": "L000262",
@@ -386,7 +540,16 @@
         {
           "line_id": "L000263",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              21,
+              22
+            ],
+            [
+              27,
+              28
+            ]
+          ]
         },
         {
           "line_id": "L000264",
@@ -396,7 +559,12 @@
         {
           "line_id": "L000265",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              3
+            ]
+          ]
         },
         {
           "line_id": "L000266",
@@ -416,12 +584,26 @@
         {
           "line_id": "L000269",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              22,
+              23
+            ],
+            [
+              26,
+              27
+            ]
+          ]
         },
         {
           "line_id": "L000270",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              16,
+              18
+            ]
+          ]
         },
         {
           "line_id": "L000271",
@@ -436,7 +618,12 @@
         {
           "line_id": "L000273",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000274",
@@ -446,7 +633,16 @@
         {
           "line_id": "L000275",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              5
+            ],
+            [
+              15,
+              16
+            ]
+          ]
         },
         {
           "line_id": "L000276",
@@ -501,7 +697,12 @@
         {
           "line_id": "L000579",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000580",
@@ -511,7 +712,12 @@
         {
           "line_id": "L000581",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              5
+            ]
+          ]
         },
         {
           "line_id": "L000582",
@@ -536,7 +742,12 @@
         {
           "line_id": "L000586",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              20,
+              21
+            ]
+          ]
         },
         {
           "line_id": "L000587",
@@ -546,7 +757,12 @@
         {
           "line_id": "L000588",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              10,
+              11
+            ]
+          ]
         },
         {
           "line_id": "L000589",
@@ -561,7 +777,12 @@
         {
           "line_id": "L000591",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              8,
+              9
+            ]
+          ]
         },
         {
           "line_id": "L000592",
@@ -576,7 +797,16 @@
         {
           "line_id": "L000594",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              5,
+              6
+            ],
+            [
+              20,
+              21
+            ]
+          ]
         },
         {
           "line_id": "L000595",
@@ -606,7 +836,12 @@
         {
           "line_id": "L000653",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              23,
+              24
+            ]
+          ]
         },
         {
           "line_id": "L000654",
@@ -636,7 +871,12 @@
         {
           "line_id": "L000602",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              18,
+              19
+            ]
+          ]
         },
         {
           "line_id": "L000603",
@@ -666,7 +906,12 @@
         {
           "line_id": "L000608",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              17,
+              18
+            ]
+          ]
         },
         {
           "line_id": "L000609",
@@ -711,12 +956,22 @@
         {
           "line_id": "L000674",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              10,
+              11
+            ]
+          ]
         },
         {
           "line_id": "L000675",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              8,
+              9
+            ]
+          ]
         },
         {
           "line_id": "L000676",
@@ -726,12 +981,22 @@
         {
           "line_id": "L000677",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              19,
+              20
+            ]
+          ]
         },
         {
           "line_id": "L000678",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000679",
@@ -776,7 +1041,12 @@
         {
           "line_id": "L000687",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000688",
@@ -786,7 +1056,16 @@
         {
           "line_id": "L000689",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              3,
+              6
+            ],
+            [
+              23,
+              24
+            ]
+          ]
         },
         {
           "line_id": "L000690",
@@ -816,7 +1095,12 @@
         {
           "line_id": "L000695",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              7,
+              8
+            ]
+          ]
         },
         {
           "line_id": "L000696",
@@ -896,7 +1180,12 @@
         {
           "line_id": "L000727",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000728",
@@ -911,7 +1200,12 @@
         {
           "line_id": "L000730",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000731",
@@ -926,22 +1220,46 @@
         {
           "line_id": "L000739",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              4,
+              7
+            ]
+          ]
         },
         {
           "line_id": "L000740",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000741",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              1,
+              4
+            ]
+          ]
         },
         {
           "line_id": "L000742",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              27,
+              28
+            ]
+          ]
         },
         {
           "line_id": "L000743",
@@ -976,7 +1294,16 @@
         {
           "line_id": "L000749",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              25,
+              26
+            ],
+            [
+              28,
+              29
+            ]
+          ]
         },
         {
           "line_id": "L000750",
@@ -986,7 +1313,16 @@
         {
           "line_id": "L000751",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              21,
+              22
+            ]
+          ]
         },
         {
           "line_id": "L000752",
@@ -996,7 +1332,12 @@
         {
           "line_id": "L000753",
           "role": "close",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              3,
+              4
+            ]
+          ]
         }
       ]
     },
@@ -1006,7 +1347,16 @@
         {
           "line_id": "L000923",
           "role": "hook",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              18,
+              19
+            ],
+            [
+              25,
+              26
+            ]
+          ]
         },
         {
           "line_id": "L000924",
@@ -1026,12 +1376,22 @@
         {
           "line_id": "L000927",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              3,
+              4
+            ]
+          ]
         },
         {
           "line_id": "L000928",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000929",
@@ -1046,12 +1406,22 @@
         {
           "line_id": "L000931",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              3,
+              4
+            ]
+          ]
         },
         {
           "line_id": "L000932",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              15,
+              17
+            ]
+          ]
         },
         {
           "line_id": "L000933",
@@ -1061,27 +1431,80 @@
         {
           "line_id": "L000934",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              11,
+              12
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              28,
+              29
+            ],
+            [
+              36,
+              37
+            ],
+            [
+              38,
+              39
+            ]
+          ]
         },
         {
           "line_id": "L000935",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              9
+            ]
+          ]
         },
         {
           "line_id": "L000936",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              5,
+              7
+            ]
+          ]
         },
         {
           "line_id": "L000937",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              7,
+              8
+            ]
+          ]
         },
         {
           "line_id": "L000938",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              8,
+              9
+            ]
+          ]
         },
         {
           "line_id": "L000939",
@@ -1091,32 +1514,70 @@
         {
           "line_id": "L000940",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              13,
+              14
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              30,
+              32
+            ]
+          ]
         },
         {
           "line_id": "L000941",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              24,
+              25
+            ]
+          ]
         },
         {
           "line_id": "L000942",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              4
+            ]
+          ]
         },
         {
           "line_id": "L000943",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              5,
+              6
+            ]
+          ]
         },
         {
           "line_id": "L000944",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              18,
+              20
+            ]
+          ]
         },
         {
           "line_id": "L000945",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              7,
+              8
+            ]
+          ]
         },
         {
           "line_id": "L000946",
@@ -1146,7 +1607,12 @@
         {
           "line_id": "L000951",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              27,
+              28
+            ]
+          ]
         },
         {
           "line_id": "L000952",
@@ -1156,52 +1622,134 @@
         {
           "line_id": "L000953",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              14,
+              15
+            ]
+          ]
         },
         {
           "line_id": "L000954",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              17,
+              18
+            ],
+            [
+              24,
+              25
+            ]
+          ]
         },
         {
           "line_id": "L000955",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              24,
+              25
+            ]
+          ]
         },
         {
           "line_id": "L000956",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              12,
+              13
+            ],
+            [
+              18,
+              19
+            ],
+            [
+              20,
+              21
+            ]
+          ]
         },
         {
           "line_id": "L000957",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000958",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              3
+            ]
+          ]
         },
         {
           "line_id": "L000959",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              11,
+              12
+            ]
+          ]
         },
         {
           "line_id": "L000960",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              6,
+              9
+            ]
+          ]
         },
         {
           "line_id": "L000961",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              20,
+              21
+            ],
+            [
+              26,
+              27
+            ]
+          ]
         },
         {
           "line_id": "L000962",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              5,
+              6
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              16,
+              17
+            ],
+            [
+              20,
+              21
+            ]
+          ]
         },
         {
           "line_id": "L000963",
@@ -1216,7 +1764,12 @@
         {
           "line_id": "L000965",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              23,
+              25
+            ]
+          ]
         },
         {
           "line_id": "L000966",
@@ -1226,7 +1779,12 @@
         {
           "line_id": "L000967",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              7,
+              10
+            ]
+          ]
         },
         {
           "line_id": "L000968",
@@ -1251,7 +1809,12 @@
         {
           "line_id": "L000972",
           "role": "close",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         }
       ]
     },
@@ -1261,7 +1824,12 @@
         {
           "line_id": "L000979",
           "role": "hook",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              28,
+              29
+            ]
+          ]
         },
         {
           "line_id": "L000980",
@@ -1271,7 +1839,20 @@
         {
           "line_id": "L000981",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              14,
+              15
+            ],
+            [
+              30,
+              31
+            ]
+          ]
         },
         {
           "line_id": "L000982",
@@ -1286,7 +1867,12 @@
         {
           "line_id": "L000984",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              9,
+              10
+            ]
+          ]
         },
         {
           "line_id": "L000985",
@@ -1311,17 +1897,32 @@
         {
           "line_id": "L000989",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              23,
+              24
+            ]
+          ]
         },
         {
           "line_id": "L000990",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              29,
+              31
+            ]
+          ]
         },
         {
           "line_id": "L000991",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L000992",
@@ -1331,7 +1932,12 @@
         {
           "line_id": "L000993",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              4,
+              5
+            ]
+          ]
         },
         {
           "line_id": "L000994",
@@ -1346,7 +1952,12 @@
         {
           "line_id": "L000996",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              32,
+              33
+            ]
+          ]
         },
         {
           "line_id": "L000997",
@@ -1356,7 +1967,12 @@
         {
           "line_id": "L000998",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              19,
+              20
+            ]
+          ]
         },
         {
           "line_id": "L000999",
@@ -1371,12 +1987,22 @@
         {
           "line_id": "L001001",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              5,
+              6
+            ]
+          ]
         },
         {
           "line_id": "L001002",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001003",
@@ -1391,7 +2017,12 @@
         {
           "line_id": "L001005",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              12,
+              13
+            ]
+          ]
         },
         {
           "line_id": "L001006",
@@ -1401,12 +2032,22 @@
         {
           "line_id": "L001007",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001008",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001009",
@@ -1416,12 +2057,30 @@
         {
           "line_id": "L001010",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              17,
+              18
+            ]
+          ]
         },
         {
           "line_id": "L001011",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              21,
+              22
+            ],
+            [
+              33,
+              34
+            ]
+          ]
         },
         {
           "line_id": "L001012",
@@ -1441,7 +2100,16 @@
         {
           "line_id": "L001015",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              3
+            ],
+            [
+              10,
+              11
+            ]
+          ]
         },
         {
           "line_id": "L001016",
@@ -1456,7 +2124,16 @@
         {
           "line_id": "L001018",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              24,
+              27
+            ]
+          ]
         },
         {
           "line_id": "L001019",
@@ -1476,7 +2153,12 @@
         {
           "line_id": "L001022",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              3,
+              4
+            ]
+          ]
         },
         {
           "line_id": "L001023",
@@ -1511,7 +2193,12 @@
         {
           "line_id": "L001029",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              11,
+              12
+            ]
+          ]
         },
         {
           "line_id": "L001030",
@@ -1526,7 +2213,12 @@
         {
           "line_id": "L001040",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001041",
@@ -1551,7 +2243,16 @@
         {
           "line_id": "L001045",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              7
+            ]
+          ]
         },
         {
           "line_id": "L001046",
@@ -1566,7 +2267,12 @@
         {
           "line_id": "L001048",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              14,
+              16
+            ]
+          ]
         },
         {
           "line_id": "L001049",
@@ -1581,7 +2287,12 @@
         {
           "line_id": "L001051",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              13,
+              15
+            ]
+          ]
         },
         {
           "line_id": "L001052",
@@ -1596,27 +2307,56 @@
         {
           "line_id": "L001054",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001055",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              1,
+              3
+            ]
+          ]
         },
         {
           "line_id": "L001056",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              3,
+              4
+            ]
+          ]
         },
         {
           "line_id": "L001057",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              5
+            ],
+            [
+              20,
+              21
+            ]
+          ]
         },
         {
           "line_id": "L001058",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              7,
+              8
+            ]
+          ]
         },
         {
           "line_id": "L001059",
@@ -1626,7 +2366,12 @@
         {
           "line_id": "L001060",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001061",
@@ -1636,7 +2381,12 @@
         {
           "line_id": "L001062",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              13,
+              14
+            ]
+          ]
         },
         {
           "line_id": "L001063",
@@ -1646,7 +2396,12 @@
         {
           "line_id": "L001064",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              24,
+              25
+            ]
+          ]
         },
         {
           "line_id": "L001065",
@@ -1656,7 +2411,16 @@
         {
           "line_id": "L001066",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              5
+            ],
+            [
+              23,
+              24
+            ]
+          ]
         },
         {
           "line_id": "L001067",
@@ -1666,7 +2430,16 @@
         {
           "line_id": "L001068",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              4,
+              5
+            ],
+            [
+              24,
+              25
+            ]
+          ]
         },
         {
           "line_id": "L001069",
@@ -1681,7 +2454,16 @@
         {
           "line_id": "L001071",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              4,
+              5
+            ],
+            [
+              22,
+              23
+            ]
+          ]
         },
         {
           "line_id": "L001072",
@@ -1691,7 +2473,12 @@
         {
           "line_id": "L001073",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              29,
+              30
+            ]
+          ]
         },
         {
           "line_id": "L001074",
@@ -1711,22 +2498,50 @@
         {
           "line_id": "L001077",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              10,
+              11
+            ]
+          ]
         },
         {
           "line_id": "L001078",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              4,
+              5
+            ]
+          ]
         },
         {
           "line_id": "L001079",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              5
+            ]
+          ]
         },
         {
           "line_id": "L001080",
           "role": "close",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              8,
+              9
+            ]
+          ]
         }
       ]
     },
@@ -1736,7 +2551,16 @@
         {
           "line_id": "L001087",
           "role": "hook",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              21,
+              22
+            ],
+            [
+              37,
+              40
+            ]
+          ]
         },
         {
           "line_id": "L001088",
@@ -1746,12 +2570,26 @@
         {
           "line_id": "L001089",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              23,
+              26
+            ]
+          ]
         },
         {
           "line_id": "L001090",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              26,
+              29
+            ],
+            [
+              29,
+              31
+            ]
+          ]
         },
         {
           "line_id": "L001091",
@@ -1766,7 +2604,16 @@
         {
           "line_id": "L001093",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              8,
+              9
+            ],
+            [
+              10,
+              11
+            ]
+          ]
         },
         {
           "line_id": "L001094",
@@ -1786,7 +2633,16 @@
         {
           "line_id": "L001097",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              3
+            ],
+            [
+              6,
+              7
+            ]
+          ]
         },
         {
           "line_id": "L001098",
@@ -1811,7 +2667,12 @@
         {
           "line_id": "L001102",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              12,
+              13
+            ]
+          ]
         },
         {
           "line_id": "L001103",
@@ -1831,7 +2692,12 @@
         {
           "line_id": "L001106",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001107",
@@ -1841,7 +2707,12 @@
         {
           "line_id": "L001108",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              5
+            ]
+          ]
         },
         {
           "line_id": "L001109",
@@ -1851,12 +2722,30 @@
         {
           "line_id": "L001110",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              10,
+              11
+            ]
+          ]
         },
         {
           "line_id": "L001111",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              3
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              14,
+              15
+            ]
+          ]
         },
         {
           "line_id": "L001112",
@@ -1961,7 +2850,16 @@
         {
           "line_id": "L001132",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              19,
+              22
+            ]
+          ]
         },
         {
           "line_id": "L001133",
@@ -1991,7 +2889,12 @@
         {
           "line_id": "L001138",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              9,
+              10
+            ]
+          ]
         },
         {
           "line_id": "L001139",
@@ -2011,7 +2914,16 @@
         {
           "line_id": "L001150",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              3
+            ],
+            [
+              7,
+              8
+            ]
+          ]
         },
         {
           "line_id": "L001151",
@@ -2026,7 +2938,12 @@
         {
           "line_id": "L001153",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001154",
@@ -2036,27 +2953,56 @@
         {
           "line_id": "L001155",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              8,
+              9
+            ]
+          ]
         },
         {
           "line_id": "L001156",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              8,
+              9
+            ]
+          ]
         },
         {
           "line_id": "L001157",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              30,
+              31
+            ]
+          ]
         },
         {
           "line_id": "L001158",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              35,
+              36
+            ]
+          ]
         },
         {
           "line_id": "L001159",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              7,
+              8
+            ]
+          ]
         },
         {
           "line_id": "L001160",
@@ -2066,12 +3012,22 @@
         {
           "line_id": "L001161",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              14,
+              15
+            ]
+          ]
         },
         {
           "line_id": "L001162",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001163",
@@ -2101,7 +3057,16 @@
         {
           "line_id": "L001168",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              12,
+              13
+            ],
+            [
+              16,
+              17
+            ]
+          ]
         },
         {
           "line_id": "L001169",
@@ -2126,12 +3091,22 @@
         {
           "line_id": "L001173",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              2
+            ]
+          ]
         },
         {
           "line_id": "L001174",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              8,
+              9
+            ]
+          ]
         },
         {
           "line_id": "L001175",
@@ -2181,12 +3156,22 @@
         {
           "line_id": "L001184",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              4,
+              5
+            ]
+          ]
         },
         {
           "line_id": "L001185",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              2
+            ]
+          ]
         },
         {
           "line_id": "L001195",
@@ -2196,7 +3181,12 @@
         {
           "line_id": "L001196",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001197",
@@ -2206,12 +3196,22 @@
         {
           "line_id": "L001198",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              11,
+              12
+            ]
+          ]
         },
         {
           "line_id": "L001199",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              27,
+              28
+            ]
+          ]
         },
         {
           "line_id": "L001200",
@@ -2221,7 +3221,12 @@
         {
           "line_id": "L001201",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              4,
+              5
+            ]
+          ]
         },
         {
           "line_id": "L001202",
@@ -2231,12 +3236,22 @@
         {
           "line_id": "L001203",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              11,
+              12
+            ]
+          ]
         },
         {
           "line_id": "L001204",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              5,
+              6
+            ]
+          ]
         },
         {
           "line_id": "L001205",
@@ -2251,7 +3266,12 @@
         {
           "line_id": "L001207",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001208",
@@ -2271,12 +3291,22 @@
         {
           "line_id": "L001211",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001212",
           "role": "close",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         }
       ]
     },
@@ -2286,7 +3316,12 @@
         {
           "line_id": "L001250",
           "role": "hook",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001251",
@@ -2306,7 +3341,12 @@
         {
           "line_id": "L001254",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001255",
@@ -2316,7 +3356,12 @@
         {
           "line_id": "L001256",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              4,
+              7
+            ]
+          ]
         },
         {
           "line_id": "L001257",
@@ -2336,7 +3381,12 @@
         {
           "line_id": "L001260",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              20,
+              23
+            ]
+          ]
         },
         {
           "line_id": "L001261",
@@ -2371,7 +3421,12 @@
         {
           "line_id": "L001267",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              2
+            ]
+          ]
         },
         {
           "line_id": "L001268",
@@ -2401,7 +3456,16 @@
         {
           "line_id": "L001273",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              9,
+              10
+            ],
+            [
+              18,
+              19
+            ]
+          ]
         },
         {
           "line_id": "L001274",
@@ -2411,7 +3475,12 @@
         {
           "line_id": "L001275",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              3,
+              6
+            ]
+          ]
         },
         {
           "line_id": "L001276",
@@ -2426,12 +3495,22 @@
         {
           "line_id": "L001278",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              12,
+              13
+            ]
+          ]
         },
         {
           "line_id": "L001279",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              14,
+              15
+            ]
+          ]
         },
         {
           "line_id": "L001280",
@@ -2456,17 +3535,32 @@
         {
           "line_id": "L001284",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              4,
+              5
+            ]
+          ]
         },
         {
           "line_id": "L001289",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              3
+            ]
+          ]
         },
         {
           "line_id": "L001290",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001291",
@@ -2476,7 +3570,12 @@
         {
           "line_id": "L001292",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              26,
+              29
+            ]
+          ]
         },
         {
           "line_id": "L001293",
@@ -2496,7 +3595,12 @@
         {
           "line_id": "L001296",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001297",
@@ -2511,7 +3615,12 @@
         {
           "line_id": "L001299",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001300",
@@ -2546,7 +3655,12 @@
         {
           "line_id": "L001306",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              5
+            ]
+          ]
         },
         {
           "line_id": "L001307",
@@ -2556,7 +3670,12 @@
         {
           "line_id": "L001308",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              3
+            ]
+          ]
         },
         {
           "line_id": "L001309",
@@ -2586,7 +3705,12 @@
         {
           "line_id": "L001314",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              4,
+              5
+            ]
+          ]
         },
         {
           "line_id": "L001315",
@@ -2601,12 +3725,26 @@
         {
           "line_id": "L001317",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001318",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              9,
+              12
+            ]
+          ]
         },
         {
           "line_id": "L001319",
@@ -2616,7 +3754,12 @@
         {
           "line_id": "L001320",
           "role": "close",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              9,
+              10
+            ]
+          ]
         }
       ]
     },
@@ -2626,17 +3769,40 @@
         {
           "line_id": "L001394",
           "role": "hook",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              15,
+              16
+            ]
+          ]
         },
         {
           "line_id": "L001395",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              14,
+              17
+            ],
+            [
+              18,
+              19
+            ]
+          ]
         },
         {
           "line_id": "L001396",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              26,
+              27
+            ]
+          ]
         },
         {
           "line_id": "L001397",
@@ -2646,22 +3812,54 @@
         {
           "line_id": "L001398",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              8,
+              9
+            ]
+          ]
         },
         {
           "line_id": "L001399",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              3
+            ],
+            [
+              21,
+              22
+            ]
+          ]
         },
         {
           "line_id": "L001400",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              25,
+              26
+            ]
+          ]
         },
         {
           "line_id": "L001401",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              12,
+              13
+            ]
+          ]
         },
         {
           "line_id": "L001402",
@@ -2671,12 +3869,26 @@
         {
           "line_id": "L001403",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              14,
+              15
+            ]
+          ]
         },
         {
           "line_id": "L001404",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              3,
+              4
+            ],
+            [
+              9,
+              10
+            ]
+          ]
         },
         {
           "line_id": "L001405",
@@ -2686,7 +3898,12 @@
         {
           "line_id": "L001406",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001407",
@@ -2696,7 +3913,12 @@
         {
           "line_id": "L001408",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001409",
@@ -2776,7 +3998,12 @@
         {
           "line_id": "L001424",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              12,
+              13
+            ]
+          ]
         },
         {
           "line_id": "L001425",
@@ -2811,12 +4038,26 @@
         {
           "line_id": "L001431",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              3
+            ],
+            [
+              26,
+              27
+            ]
+          ]
         },
         {
           "line_id": "L001432",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              30,
+              32
+            ]
+          ]
         },
         {
           "line_id": "L001433",
@@ -2826,7 +4067,12 @@
         {
           "line_id": "L001434",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              3,
+              4
+            ]
+          ]
         },
         {
           "line_id": "L001435",
@@ -2856,12 +4102,22 @@
         {
           "line_id": "L001440",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              18,
+              19
+            ]
+          ]
         },
         {
           "line_id": "L001441",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001442",
@@ -2886,22 +4142,46 @@
         {
           "line_id": "L001446",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001451",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001452",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              10,
+              11
+            ],
+            [
+              15,
+              16
+            ]
+          ]
         },
         {
           "line_id": "L001453",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              18,
+              21
+            ]
+          ]
         },
         {
           "line_id": "L001454",
@@ -2911,7 +4191,12 @@
         {
           "line_id": "L001455",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              7,
+              8
+            ]
+          ]
         },
         {
           "line_id": "L001456",
@@ -2931,7 +4216,12 @@
         {
           "line_id": "L001459",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001460",
@@ -2946,7 +4236,12 @@
         {
           "line_id": "L001462",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              5,
+              6
+            ]
+          ]
         },
         {
           "line_id": "L001463",
@@ -2971,7 +4266,12 @@
         {
           "line_id": "L001467",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              14,
+              16
+            ]
+          ]
         },
         {
           "line_id": "L001468",
@@ -2996,17 +4296,36 @@
         {
           "line_id": "L001472",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              17,
+              18
+            ]
+          ]
         },
         {
           "line_id": "L001473",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              3
+            ]
+          ]
         },
         {
           "line_id": "L001474",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              24,
+              25
+            ]
+          ]
         },
         {
           "line_id": "L001475",
@@ -3036,7 +4355,12 @@
         {
           "line_id": "L001480",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              9,
+              10
+            ]
+          ]
         },
         {
           "line_id": "L001481",
@@ -3046,12 +4370,30 @@
         {
           "line_id": "L001482",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              8,
+              9
+            ],
+            [
+              11,
+              12
+            ]
+          ]
         },
         {
           "line_id": "L001483",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ],
+            [
+              24,
+              25
+            ]
+          ]
         },
         {
           "line_id": "L001484",
@@ -3061,12 +4403,22 @@
         {
           "line_id": "L001485",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              26,
+              27
+            ]
+          ]
         },
         {
           "line_id": "L001486",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              22,
+              23
+            ]
+          ]
         },
         {
           "line_id": "L001487",
@@ -3096,7 +4448,12 @@
         {
           "line_id": "L001492",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              6,
+              7
+            ]
+          ]
         },
         {
           "line_id": "L001493",
@@ -3111,7 +4468,12 @@
         {
           "line_id": "L001495",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              5,
+              6
+            ]
+          ]
         },
         {
           "line_id": "L001496",
@@ -3126,7 +4488,16 @@
         {
           "line_id": "L001556",
           "role": "hook",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              3
+            ],
+            [
+              14,
+              17
+            ]
+          ]
         },
         {
           "line_id": "L001557",
@@ -3136,7 +4507,12 @@
         {
           "line_id": "L001558",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001559",
@@ -3146,7 +4522,12 @@
         {
           "line_id": "L001560",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              0,
+              1
+            ]
+          ]
         },
         {
           "line_id": "L001561",
@@ -3161,27 +4542,64 @@
         {
           "line_id": "L001581",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              3
+            ],
+            [
+              19,
+              20
+            ]
+          ]
         },
         {
           "line_id": "L001582",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              4,
+              5
+            ]
+          ]
         },
         {
           "line_id": "L001583",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              6,
+              7
+            ]
+          ]
         },
         {
           "line_id": "L001584",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              24,
+              25
+            ]
+          ]
         },
         {
           "line_id": "L001585",
           "role": "body",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              2,
+              3
+            ],
+            [
+              24,
+              27
+            ],
+            [
+              28,
+              29
+            ]
+          ]
         },
         {
           "line_id": "L001586",
@@ -3191,7 +4609,12 @@
         {
           "line_id": "L001587",
           "role": "close",
-          "mask_ranges": []
+          "mask_ranges": [
+            [
+              20,
+              21
+            ]
+          ]
         }
       ]
     }

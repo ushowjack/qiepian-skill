@@ -203,4 +203,106 @@ def render_output(source_text: str, plan: dict[str, Any]) -> str:
 
 
 def validate_output(source_text: str, output_text: str) -> None:
-    raise NotImplementedError
+    source_lookup = _source_lookup_by_timestamp(source_text)
+    for raw_line in output_text.splitlines():
+        if not raw_line:
+            continue
+        if raw_line.startswith("#"):
+            if raw_line == "#":
+                raise ValueError("topic heading must not be empty")
+            continue
+        match = TIMESTAMP_LINE_RE.match(raw_line)
+        if not match:
+            raise ValueError(f"invalid output line: {raw_line!r}")
+
+        timestamp = match.group("timestamp")
+        body = match.group("text")
+        source_bodies = source_lookup.get(timestamp, [])
+        if not source_bodies:
+            raise ValueError(f"timestamp not found in source: {timestamp}")
+
+        same_length_sources = [source_body for source_body in source_bodies if len(source_body) == len(body)]
+        if not same_length_sources:
+            raise ValueError(f"body length differs from source for timestamp: {timestamp}")
+
+        first_change: tuple[int, str, str] | None = None
+        for source_body in same_length_sources:
+            mismatch = _first_unmasked_mismatch(source_body, body)
+            if mismatch is None:
+                break
+            if first_change is None:
+                first_change = mismatch
+        else:
+            assert first_change is not None
+            index, source_char, output_char = first_change
+            raise ValueError(
+                f"changed source character at {timestamp} body index {index}: "
+                f"{source_char!r} -> {output_char!r}"
+            )
+
+
+def _source_lookup_by_timestamp(source_text: str) -> dict[str, list[str]]:
+    lookup: dict[str, list[str]] = {}
+    for record in parse_transcript(source_text):
+        lookup.setdefault(record.timestamp, []).append(record.text)
+    return lookup
+
+
+def _first_unmasked_mismatch(source_body: str, output_body: str) -> tuple[int, str, str] | None:
+    for index, (source_char, output_char) in enumerate(zip(source_body, output_body)):
+        if output_char == "-":
+            continue
+        if output_char != source_char:
+            return index, source_char, output_char
+    return None
+
+
+def _records_as_json(records: list[TranscriptLine]) -> str:
+    payload = []
+    for record in records:
+        item = asdict(record)
+        item["mask_candidates"] = [asdict(candidate) for candidate in detect_fillers(record.text)]
+        payload.append(item)
+    return json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    subparsers = parser.add_subparsers(dest="command", required=True)
+
+    parse_parser = subparsers.add_parser("parse", help="Parse transcript and print line records.")
+    parse_parser.add_argument("input", type=Path)
+
+    render_parser = subparsers.add_parser("render", help="Render final output from transcript and plan.")
+    render_parser.add_argument("input", type=Path)
+    render_parser.add_argument("plan", type=Path)
+
+    validate_parser = subparsers.add_parser("validate", help="Validate output against source transcript.")
+    validate_parser.add_argument("input", type=Path)
+    validate_parser.add_argument("output", type=Path)
+
+    args = parser.parse_args(argv)
+
+    try:
+        if args.command == "parse":
+            source_text = args.input.read_text(encoding="utf-8")
+            print(_records_as_json(parse_transcript(source_text)), end="")
+        elif args.command == "render":
+            source_text = args.input.read_text(encoding="utf-8")
+            plan = load_plan(args.plan.read_text(encoding="utf-8"))
+            print(render_output(source_text, plan), end="")
+        elif args.command == "validate":
+            source_text = args.input.read_text(encoding="utf-8")
+            output_text = args.output.read_text(encoding="utf-8")
+            validate_output(source_text, output_text)
+            print("ok")
+        else:
+            raise ValueError(f"unknown command: {args.command}")
+    except ValueError as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 2
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

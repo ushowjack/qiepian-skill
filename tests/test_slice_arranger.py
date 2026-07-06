@@ -51,3 +51,33 @@ class SliceArrangerTests(unittest.TestCase):
         output = render_output(source, plan)
 
         self.assertEqual(output, expected)
+
+    def test_validate_output_accepts_rendered_output(self):
+        source = (FIXTURES / "live-slice-basic-input.txt").read_text(encoding="utf-8")
+        output = (FIXTURES / "live-slice-basic-expected.txt").read_text(encoding="utf-8")
+
+        validate_output(source, output)
+
+    def test_validate_output_rejects_unicode_dash_in_body(self):
+        source = (FIXTURES / "live-slice-basic-input.txt").read_text(encoding="utf-8")
+        output = (FIXTURES / "live-slice-basic-expected.txt").read_text(encoding="utf-8")
+        bad_output = output.replace("--不是", "—-不是", 1)
+
+        with self.assertRaisesRegex(ValueError, "changed source character"):
+            validate_output(source, bad_output)
+
+    def test_validate_output_rejects_rewritten_body_character(self):
+        source = (FIXTURES / "live-slice-basic-input.txt").read_text(encoding="utf-8")
+        output = (FIXTURES / "live-slice-basic-expected.txt").read_text(encoding="utf-8")
+        bad_output = output.replace("是判断力问题", "是判斷力问题", 1)
+
+        with self.assertRaisesRegex(ValueError, "changed source character"):
+            validate_output(source, bad_output)
+
+    def test_validate_output_rejects_changed_body_length(self):
+        source = (FIXTURES / "live-slice-basic-input.txt").read_text(encoding="utf-8")
+        output = (FIXTURES / "live-slice-basic-expected.txt").read_text(encoding="utf-8")
+        bad_output = output.replace("特别关键", "特别关键啊", 1)
+
+        with self.assertRaisesRegex(ValueError, "body length"):
+            validate_output(source, bad_output)

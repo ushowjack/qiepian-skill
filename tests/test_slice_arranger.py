@@ -1,4 +1,6 @@
 from pathlib import Path
+import subprocess
+import sys
 import unittest
 
 from scripts.slice_arranger import (
@@ -81,3 +83,32 @@ class SliceArrangerTests(unittest.TestCase):
 
         with self.assertRaisesRegex(ValueError, "body length"):
             validate_output(source, bad_output)
+
+
+class SliceArrangerCliTests(unittest.TestCase):
+    def test_cli_render_matches_expected_fixture(self):
+        input_path = FIXTURES / "live-slice-basic-input.txt"
+        plan_path = FIXTURES / "live-slice-basic-plan.json"
+        expected = (FIXTURES / "live-slice-basic-expected.txt").read_text(encoding="utf-8")
+
+        completed = subprocess.run(
+            [sys.executable, "scripts/slice_arranger.py", "render", str(input_path), str(plan_path)],
+            check=True,
+            text=True,
+            capture_output=True,
+        )
+
+        self.assertEqual(completed.stdout, expected)
+
+    def test_cli_validate_accepts_expected_fixture(self):
+        input_path = FIXTURES / "live-slice-basic-input.txt"
+        output_path = FIXTURES / "live-slice-basic-expected.txt"
+
+        completed = subprocess.run(
+            [sys.executable, "scripts/slice_arranger.py", "validate", str(input_path), str(output_path)],
+            check=True,
+            text=True,
+            capture_output=True,
+        )
+
+        self.assertEqual(completed.stdout, "ok\n")

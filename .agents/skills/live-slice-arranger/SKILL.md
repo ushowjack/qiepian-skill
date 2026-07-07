@@ -1,11 +1,13 @@
 ---
 name: live-slice-arranger
-description: Use when arranging timestamped livestream, interview, or oral transcript text into validated short-video theme slices; supports model-selected high-potential topics, good/bad sample calibration, custom filler and catchphrase files, source-preserving ASCII-hyphen masking, and deterministic render/validation scripts.
+description: Use when arranging timestamped livestream, interview, or oral transcript text into validated short-video theme slices; supports model-selected high-potential topics, good/bad sample calibration, custom filler and catchphrase files, source-preserving ASCII-hyphen masking, deterministic render/validation scripts, and iterative draft revision. Do not use for video cutting, transcoding, exporting, or media processing.
 ---
 
 # Live Slice Arranger
 
 当用户提供带时间戳的直播稿、访谈稿或口播稿，并希望输出主题切片稿时，使用本 skill。
+
+本 skill 只做切片选稿、切片稿生成、口水词遮罩、样本校准和改稿校验；不处理视频、音频、转码、导出或媒体文件。
 
 ## Core Rule
 

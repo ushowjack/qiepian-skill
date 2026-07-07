@@ -13,9 +13,9 @@
 - 修改 skill 后运行 `python3 /Users/ushowjack/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/live-slice-arranger` 和同一路径的全局 skill 校验。
 - 使用 SSH 提交 GitHub。
 - 不要重复造轮子，尽可能使用已经存在的依赖库实现。
+- 本 skill 只做切片选稿、切片稿生成、口水词遮罩、样本校准和改稿校验；不做视频切割、转码、导出或其他媒体处理。
 
 ## Project Notes
 
 - This repository is a Codex skill package. Keep `SKILL.md` concise and put detailed reference material under `references/`.
-- Prefer battle-tested media tools such as `ffmpeg` and `ffprobe` for video and audio operations.
-- Add scripts only when they remove repeated, error-prone command construction or validation work.
+- Add scripts only when they remove repeated, error-prone transcript parsing, rendering, or validation work.

@@ -49,6 +49,13 @@ class SliceArrangerTests(unittest.TestCase):
         self.assertEqual(candidates[0].text, "说实话")
         self.assertEqual(candidates[0].kind, "custom_filler")
 
+    def test_detect_fillers_does_not_treat_e_as_part_of_words(self):
+        text = "社会消费品零售总额同比增长，金额不低，额，这句有口癖"
+
+        candidates = detect_fillers(text)
+
+        self.assertEqual([(candidate.text, candidate.kind) for candidate in candidates], [("额", "hard_filler")])
+
     def test_load_extra_fillers_reads_plain_text_and_markdown_bullets(self):
         custom_path = FIXTURES / "custom-fillers-example.md"
         custom_path.write_text("# comment\n- 说实话\n坦白讲\n", encoding="utf-8")
@@ -127,6 +134,21 @@ class SliceArrangerTests(unittest.TestCase):
 
         with self.assertRaisesRegex(ValueError, "custom_filler"):
             validate_output(source, output, extra_fillers=("说实话",))
+
+    def test_validate_output_allows_unmasked_e_inside_words(self):
+        source = "00:01.000 - 00:03.000 整个社零的总额，同比是负增长0.6%。\n"
+        output = "#社零转负\n00:01.000 - 00:03.000 整个社零的总额，同比是负增长0.6%。\n"
+
+        validate_output(source, output)
+
+    def test_validate_output_rejects_too_many_lines_in_single_clip(self):
+        source = "".join(
+            f"00:{second:02d}.000 - 00:{second:02d}.500 这是第{second}条有效观点\n" for second in range(1, 10)
+        )
+        output = "#单条切片过长\n" + source
+
+        with self.assertRaisesRegex(ValueError, "too many lines in clip"):
+            validate_output(source, output)
 
     def test_validate_output_rejects_repeated_sentence_level_body(self):
         source = (

@@ -18,6 +18,7 @@ TIMESTAMP_LINE_RE = re.compile(
 GENERIC_TITLE_RE = re.compile(r"^(主题名?|片段|切片|观点|重点|总结)[一二三四五六七八九十\d]*$")
 MIN_SOURCE_LINES_FOR_COVERAGE_GATE = 10
 MIN_NORMALIZED_BODY_LENGTH_FOR_DUPLICATE_GATE = 8
+DEFAULT_MAX_LINES_PER_CLIP = 8
 
 FILLERS: dict[str, tuple[str, ...]] = {
     "hard_filler": (
@@ -149,7 +150,7 @@ def detect_fillers(text: str, extra_terms: tuple[str, ...] = ()) -> list[MaskCan
             if index == -1:
                 break
             end = index + len(term)
-            if not any(occupied[index:end]):
+            if not any(occupied[index:end]) and _is_detectable_filler_occurrence(text, index, end, term, kind):
                 for pos in range(index, end):
                     occupied[pos] = True
                 candidates.append(MaskCandidate(index, end, term, kind))
@@ -289,6 +290,7 @@ def validate_output(
     *,
     extra_fillers: tuple[str, ...] = (),
     max_clips: int = 15,
+    max_lines_per_clip: int = DEFAULT_MAX_LINES_PER_CLIP,
     max_line_coverage: float = 0.8,
     max_soft_fillers: int = 8,
     max_soft_filler_ratio: float = 0.03,
@@ -337,6 +339,9 @@ def validate_output(
         raise ValueError("output contains no timestamp lines")
     if len(clips) > max_clips:
         raise ValueError(f"too many clips: {len(clips)} > {max_clips}")
+    for title, items in clips:
+        if len(items) > max_lines_per_clip:
+            raise ValueError(f"too many lines in clip {title!r}: {len(items)} > {max_lines_per_clip}")
     if any(not items for _, items in clips):
         empty_titles = ", ".join(title for title, items in clips if not items)
         raise ValueError(f"topic heading has no timestamp lines: {empty_titles}")
@@ -398,7 +403,7 @@ def _validate_filler_residue(
         visible = _visible_body(item.body)
         visible_length += len(visible)
         for term, kind in _filler_entries(extra_fillers):
-            occurrences = _count_occurrences(visible, term)
+            occurrences = _count_occurrences(visible, term, kind)
             if not occurrences:
                 continue
             if kind in blocking_kinds:
@@ -436,7 +441,7 @@ def _normalize_for_duplicate_gate(text: str, extra_fillers: tuple[str, ...]) -> 
     return re.sub(r"[^\w\u4e00-\u9fff]+", "", normalized)
 
 
-def _count_occurrences(text: str, term: str) -> int:
+def _count_occurrences(text: str, term: str, kind: str | None = None) -> int:
     if not term:
         return 0
     count = 0
@@ -445,8 +450,23 @@ def _count_occurrences(text: str, term: str) -> int:
         index = text.find(term, start)
         if index == -1:
             return count
-        count += 1
+        end = index + len(term)
+        if _is_detectable_filler_occurrence(text, index, end, term, kind):
+            count += 1
         start = index + len(term)
+
+
+def _is_detectable_filler_occurrence(text: str, start: int, end: int, term: str, kind: str | None) -> bool:
+    if term != "额":
+        return True
+
+    previous_char = text[start - 1] if start > 0 else ""
+    next_char = text[end] if end < len(text) else ""
+    return not _is_word_char(previous_char) and not _is_word_char(next_char)
+
+
+def _is_word_char(char: str) -> bool:
+    return bool(char) and (char.isalnum() or "\u4e00" <= char <= "\u9fff")
 
 
 def _source_lookup_by_timestamp(source_text: str) -> dict[str, list[str]]:
@@ -491,6 +511,7 @@ def main(argv: list[str] | None = None) -> int:
     validate_parser.add_argument("output", type=Path)
     validate_parser.add_argument("--filler-file", action="append", type=Path, default=[])
     validate_parser.add_argument("--max-clips", type=int, default=15)
+    validate_parser.add_argument("--max-lines-per-clip", type=int, default=DEFAULT_MAX_LINES_PER_CLIP)
     validate_parser.add_argument("--max-line-coverage", type=float, default=0.8)
     validate_parser.add_argument("--max-soft-fillers", type=int, default=8)
     validate_parser.add_argument("--max-soft-filler-ratio", type=float, default=0.03)
@@ -515,6 +536,7 @@ def main(argv: list[str] | None = None) -> int:
                 output_text,
                 extra_fillers=extra_fillers,
                 max_clips=args.max_clips,
+                max_lines_per_clip=args.max_lines_per_clip,
                 max_line_coverage=args.max_line_coverage,
                 max_soft_fillers=args.max_soft_fillers,
                 max_soft_filler_ratio=args.max_soft_filler_ratio,

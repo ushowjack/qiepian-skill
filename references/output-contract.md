@@ -23,6 +23,7 @@
 - 同一句或只去掉口水词后等价的一句话不能重复出现。
 - 同一大主题可以重复，但必须服务于短视频强调：新增角度、证据、风险、观众动作或结论。
 - 硬口水词、重复口癖词和用户指定口癖词应尽量被 ASCII `-` 遮罩。
+- 单条切片默认最多 8 行；更长的解释链应拆成不同 takeaway，或删掉弱铺垫和百科式枚举。
 
 ## 校验命令
 
@@ -30,4 +31,4 @@
 python3 <skill_dir>/scripts/slice_arranger.py validate <input.txt> <output.txt> --filler-file <custom-fillers.txt>
 ```
 
-如用户明确要更多切片，可以提高 `--max-clips`；如用户明确要覆盖更多原文，可以提高 `--max-line-coverage`。不要为了通过校验而手改最终输出，必须回到 JSON 计划重新渲染。
+如用户明确要更多切片，可以提高 `--max-clips`；如用户明确要单条长解释，可以提高 `--max-lines-per-clip`；如用户明确要覆盖更多原文，可以提高 `--max-line-coverage`。不要为了通过校验而手改最终输出，必须回到 JSON 计划重新渲染。

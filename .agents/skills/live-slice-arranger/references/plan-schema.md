@@ -23,13 +23,13 @@
 }
 ```
 
-- `line_id` must come from `scripts/slice_arranger.py parse`.
-- `mask_ranges` are body offsets, zero-based and left-closed/right-open: `[start, end)`.
-- The model must not write final transcript lines by hand.
+- `line_id` 必须来自 `scripts/slice_arranger.py parse`。
+- `mask_ranges` 是正文偏移量，从 0 开始，左闭右开：`[start, end)`。
+- 模型不得手写最终转写行。
 - `takeaway` 和 `selection_reason` 是必填字段，用来阻止“看到一个主题就切一个”的罗列式输出。
-- `title` values do not need to be unique. Repeated themes and repeated headings are allowed only when the selected lines add a materially different angle.
+- `title` 不需要唯一。只有当选中行提供了实质不同的角度时，才允许重复主题或重复标题。
 - 如果 `title` 或 `repeat_group` 重复，必须填写 `repeat_reason`。
-- Keep each `line_id` unique across the plan unless the renderer is changed to support deliberate reuse.
+- 除非渲染器改为支持有意复用，否则计划中的每个 `line_id` 都必须唯一。
 
 ## 选题流程
 
@@ -40,11 +40,11 @@
 - 每条切片可以是单条强行，也可以是 2-4 行紧凑组合。
 - 标题要像短视频主题，不要使用 `主题1`、`片段2`、`重点三` 这类泛化标题。
 
-Before finalizing `clips`, run this plan review privately:
+最终确定 `clips` 前，私下执行以下计划审查：
 
-1. Write the one-sentence takeaway of each candidate privately.
-2. Group candidates with the same takeaway, same evidence, or same viewer action.
-3. Keep the candidate with the strongest hook, most concrete evidence, or clearest decision rule.
-4. Keep multiple candidates from the same broad topic only when their takeaways differ.
-5. Drop candidates that only repeat a setup, disclaimer, transition, or "this is important" line.
-6. Drop a candidate when it only proves that the topic appeared in the transcript, not that it can become a short-video card.
+1. 私下写出每个候选的一句话 takeaway。
+2. 将 takeaway、证据或观众行动相同的候选分组。
+3. 保留 hook 最强、证据最具体或决策规则最清楚的候选。
+4. 只有 takeaway 不同时，才保留同一大主题下的多个候选。
+5. 删除只是在重复铺垫、免责声明、转场或“这很重要”的候选。
+6. 如果候选只能证明该主题在转写稿里出现过，而不能成为短视频卡片，也删除。

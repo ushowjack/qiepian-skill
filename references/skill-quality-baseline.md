@@ -1,4 +1,4 @@
-# Skill Quality Baseline
+# Skill 质量基线
 
 本 skill 的默认判断是：输出质量优先通过 skill 设计、样例、脚本和验证闭环改进，而不是先假设需要训练或微调模型。
 

@@ -2,7 +2,7 @@
 
 # AGENTS.md
 
-## Instructions
+## 指令
 
 - 使用中文输出文档
 - 每次处理好文档后都询问用户是否要提交 git。
@@ -15,7 +15,7 @@
 - 不要重复造轮子，尽可能使用已经存在的依赖库实现。
 - 本 skill 只做切片选稿、切片稿生成、口水词遮罩、样本校准和改稿校验；不做视频切割、转码、导出或其他媒体处理。
 
-## Project Notes
+## 项目说明
 
-- This repository is a Codex skill package. Keep `SKILL.md` concise and put detailed reference material under `references/`.
-- Add scripts only when they remove repeated, error-prone transcript parsing, rendering, or validation work.
+- 本仓库是 Codex skill 包。保持 `SKILL.md` 简洁，把详细参考资料放在 `references/` 下。
+- 只有当脚本能消除重复且易出错的转写解析、渲染或校验工作时，才新增脚本。

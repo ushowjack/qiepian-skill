@@ -1,6 +1,6 @@
 interface:
-  display_name: "Qiepian Skill"
-  short_description: "Select and refine timestamped transcript slices."
-  default_prompt: "Use $qiepian-skill to turn my timestamped livestream transcript into validated short-video slice drafts."
+  display_name: "切片 Skill"
+  short_description: "选择并打磨带时间戳的转写稿切片。"
+  default_prompt: "使用 $qiepian-skill 将我的带时间戳直播转写稿转成已校验的短视频切片草稿。"
 policy:
   allow_implicit_invocation: true

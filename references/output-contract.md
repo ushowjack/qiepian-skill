@@ -7,14 +7,14 @@
 00:14.580 - 00:26.900 -我觉得这个地方--特别关键
 ```
 
-Hard rules:
+硬性规则：
 
-- Timestamp text must be copied exactly.
-- Body length must equal the source body length.
-- Body edits are limited to replacing source characters with ASCII `-`.
-- No insertion, deletion, movement, punctuation normalization, or width conversion.
-- Unicode dash characters such as `–`, `—`, `−`, and `－` are forbidden.
-- If uncertain, preserve the source character.
+- 时间戳文本必须逐字复制。
+- 正文长度必须等于源正文长度。
+- 正文编辑仅限于把源字符替换为 ASCII `-`。
+- 不允许插入、删除、移动、标点规范化或全半角转换。
+- 禁止使用 `–`、`—`、`−`、`－` 等 Unicode 横线字符。
+- 不确定是否遮罩时，保留源字符。
 
 ## 质量规则
 

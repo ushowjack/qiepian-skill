@@ -12,32 +12,32 @@
 ## 精选而不是罗列
 
 - 先建立高召回候选池，再删掉弱卡片；最终输出必须精选。
-- For a medium transcript, aim for 5-8 clips when enough source lines exist.
-- For a long livestream draft, aim for 8-15 clips when enough source lines exist.
-- A clip may be a single strong timestamp line or a compact group of 2-4 lines.
+- 对中等长度转写稿，源行足够时目标为 5-8 条切片。
+- 对长直播草稿，源行足够时目标为 8-15 条切片。
+- 一个切片可以是一条强时间戳行，也可以是 2-4 行的紧凑组合。
 - 不要因为一个主题在原文出现过就切；它必须有短视频传播理由。
-- Topic headings may repeat only when the source returns to the same theme from a clearly different angle.
-- Do not force topic diversity if repeated themes produce stronger short-video cards, but each repeated theme must add a new claim, risk, data point, audience question, or action rule.
+- 只有当源内容从明确不同的角度回到同一主题时，主题标题才可以重复。
+- 如果重复主题能产出更强的短视频卡片，不要强行追求主题多样性；但每个重复主题都必须增加新的论点、风险、数据点、观众问题或行动规则。
 
-## Topic Quality Gate
+## 主题质量门槛
 
-Keep a candidate only when it has at least one of these signals:
+只有候选至少具备以下一个信号时才保留：
 
-- A concrete conclusion, warning, decision rule, or counterintuitive claim.
-- A specific data point, named event, timing window, or causal chain.
-- A viewer-facing answer to a question the audience is likely already asking.
-- A clear risk distinction between two similar choices, sectors, companies, or time horizons.
-- A sentence that can become a hook without rewriting the source text.
+- 具体结论、警示、决策规则或反直觉判断。
+- 具体数据点、具名事件、时间窗口或因果链。
+- 面向观众的回答，并且该问题很可能正是观众已经在问的。
+- 对两个相似选择、行业、公司或时间跨度之间的风险差异有清晰区分。
+- 不改写源文本也能成为 hook 的句子。
 
-Drop or merge a candidate when it is mostly:
+当候选主要属于以下情况时，删除或合并：
 
-- Compliance setup, throat-clearing, live-room interaction, or generic context.
-- A restatement of a nearby card's conclusion with weaker evidence.
-- A transition that only says the next point is important.
-- A long explanation where no single line can serve as a hook, answer, or decision rule.
-- A topic label with no strong line underneath.
+- 合规铺垫、清嗓内容、直播间互动或泛泛上下文。
+- 用更弱证据重复附近卡片的结论。
+- 只是在说下一个点很重要的转场。
+- 很长的解释，但没有任何单行能作为 hook、回答或决策规则。
+- 只有主题标签，下面没有强句子。
 
-## Dryness Gate
+## 干净度门槛
 
 输出要更干净，但不能改写原文：
 
@@ -46,21 +46,21 @@ Drop or merge a candidate when it is mostly:
 - 不为了“干净”删除整行；如果一行删到只剩空泛语气，就整条候选降权或删除。
 - 保留必要重复：短视频为了强调同一个判断，可以让主题重复出现；但不能让同一句话或同一个空泛语气反复出现。
 
-## Repetition Control
+## 重复控制
 
-Cluster candidates by their real answer, not by the heading text. If two clips would make the viewer take the same note, keep the stronger one.
+按真实回答聚类候选，而不是按标题文本聚类。如果两个切片会让观众记下同一条笔记，保留更强的那个。
 
-Repeated themes are allowed only when the angle differs, for example:
+只有角度不同时才允许重复主题，例如：
 
-- Same AI selloff theme, but one card explains the news trigger and another explains the capital-expenditure indicator.
-- Same consumption theme, but one card covers social retail data and another covers property-sales transmission.
-- Same risk theme, but one card gives near-term earnings-season risk and another gives long-term depreciation pressure.
+- 同样是 AI 抛售主题，一张卡解释新闻触发因素，另一张卡解释资本开支指标。
+- 同样是消费主题，一张卡讲社零数据，另一张卡讲地产销售传导。
+- 同样是风险主题，一张卡给出短期财报季风险，另一张卡给出长期折旧压力。
 
-Avoid wheel-spinning output:
+避免原地打转的输出：
 
-- Do not split one point into multiple cards just because the transcript repeats it.
-- Do not keep adjacent lines that say "this is important" without adding the actual reason.
-- Do not use multiple headings that differ only in wording while the selected lines make the same conclusion.
-- Prefer one compact 2-4 line card over two thin cards when the second card only repeats the first card's setup.
+- 不要因为转写稿重复了一个点，就把它拆成多张卡。
+- 不要保留只说“这很重要”但没有补充真实理由的相邻行。
+- 如果选中行表达的是同一个结论，不要只靠不同措辞制造多个标题。
+- 当第二张卡只重复第一张卡的铺垫时，优先合并成一张紧凑的 2-4 行卡。
 
-Do not invent transitions. Reorder whole timestamp lines only.
+不要发明转场。只能重排完整时间戳行。

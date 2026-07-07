@@ -1,15 +1,15 @@
-# Bad Examples
+# 反例
 
-## Bad: 改写原文
+## 反例：改写原文
 
 ```text
 #判断力才是差距
 00:41.200 - 00:52.600 判断力比技巧更重要
 ```
 
-The line above is invalid because it invents a rewritten sentence instead of masking source characters.
+上面的行无效，因为它发明了改写句，而不是遮罩源字符。
 
-## Bad: 同一个 takeaway 重复切
+## 反例：同一个 takeaway 重复切
 
 ```text
 #AI风险要看资本开支
@@ -22,9 +22,9 @@ The line above is invalid because it invents a rewritten sentence instead of mas
 45:50.040 - 45:52.640 个资本开支的这个这个增速和指引的。
 ```
 
-Both cards tell the viewer to watch cloud-capex growth. Keep the stronger card, or keep both only if one covers a different angle such as near-term earnings timing, cash-flow pressure, or depreciation pressure.
+这两张卡都在告诉观众关注云资本开支增速。保留更强的一张；只有当其中一张覆盖了不同角度，例如短期财报时点、现金流压力或折旧压力时，才同时保留。
 
-## Bad: 罗列主题但没有短视频价值
+## 反例：罗列主题但没有短视频价值
 
 ```text
 #主题1

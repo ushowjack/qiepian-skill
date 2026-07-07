@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Arrange timestamped live transcripts into validated short-video slice text."""
+"""将带时间戳的直播转写稿编排为可校验的短视频切片文本。"""
 
 from __future__ import annotations
 
@@ -478,15 +478,15 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     subparsers = parser.add_subparsers(dest="command", required=True)
 
-    parse_parser = subparsers.add_parser("parse", help="Parse transcript and print line records.")
+    parse_parser = subparsers.add_parser("parse", help="解析转写稿并打印行记录。")
     parse_parser.add_argument("input", type=Path)
     parse_parser.add_argument("--filler-file", action="append", type=Path, default=[])
 
-    render_parser = subparsers.add_parser("render", help="Render final output from transcript and plan.")
+    render_parser = subparsers.add_parser("render", help="根据转写稿和计划渲染最终输出。")
     render_parser.add_argument("input", type=Path)
     render_parser.add_argument("plan", type=Path)
 
-    validate_parser = subparsers.add_parser("validate", help="Validate output against source transcript.")
+    validate_parser = subparsers.add_parser("validate", help="根据源转写稿校验输出。")
     validate_parser.add_argument("input", type=Path)
     validate_parser.add_argument("output", type=Path)
     validate_parser.add_argument("--filler-file", action="append", type=Path, default=[])

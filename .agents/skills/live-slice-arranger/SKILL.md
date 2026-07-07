@@ -43,7 +43,7 @@ python3 <skill_dir>/scripts/slice_arranger.py render <input.txt> <plan.json> > <
 python3 <skill_dir>/scripts/slice_arranger.py validate <input.txt> <output.txt> --filler-file <custom-fillers.txt>
 ```
 
-9. 校验失败时，修改 JSON 计划并重新渲染；不要手改最终输出。校验通过后，只返回已校验的批量输出。
+9. 校验失败时，修改 JSON 计划并重新渲染；不要手改最终输出。校验通过后，终稿必须保存为 `.txt` 文件，并把该文件作为最终交付；对话里只需说明文件路径和校验结果，不要用聊天正文替代终稿文件。
 
 ## 硬性约束
 

@@ -5,6 +5,7 @@ import unittest
 
 from scripts.slice_arranger import (
     detect_fillers,
+    load_extra_fillers,
     load_plan,
     parse_transcript,
     render_output,
@@ -41,9 +42,37 @@ class SliceArrangerTests(unittest.TestCase):
             ],
         )
 
+    def test_detect_fillers_includes_custom_filler_terms(self):
+        text = "说实话这个判断很关键"
+        candidates = detect_fillers(text, ("说实话",))
+
+        self.assertEqual(candidates[0].text, "说实话")
+        self.assertEqual(candidates[0].kind, "custom_filler")
+
+    def test_load_extra_fillers_reads_plain_text_and_markdown_bullets(self):
+        custom_path = FIXTURES / "custom-fillers-example.md"
+        custom_path.write_text("# comment\n- 说实话\n坦白讲\n", encoding="utf-8")
+        self.addCleanup(custom_path.unlink)
+
+        self.assertEqual(load_extra_fillers([custom_path]), ("说实话",))
+
     def test_parse_transcript_rejects_unparseable_lines(self):
         with self.assertRaisesRegex(ValueError, "invalid timestamp line"):
             parse_transcript("这不是时间戳行")
+
+    def test_render_output_requires_takeaway_and_selection_reason(self):
+        source = (FIXTURES / "live-slice-basic-input.txt").read_text(encoding="utf-8")
+        plan = {
+            "clips": [
+                {
+                    "title": "判断力才是差距",
+                    "items": [{"line_id": "L000003", "mask_ranges": [[0, 2]]}],
+                }
+            ]
+        }
+
+        with self.assertRaisesRegex(ValueError, "takeaway"):
+            render_output(source, plan)
 
     def test_render_output_reorders_lines_and_masks_by_ranges(self):
         source = (FIXTURES / "live-slice-basic-input.txt").read_text(encoding="utf-8")
@@ -84,6 +113,37 @@ class SliceArrangerTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "body length"):
             validate_output(source, bad_output)
 
+    def test_validate_output_rejects_generic_topic_heading(self):
+        source = (FIXTURES / "live-slice-basic-input.txt").read_text(encoding="utf-8")
+        output = (FIXTURES / "live-slice-basic-expected.txt").read_text(encoding="utf-8")
+        bad_output = output.replace("#判断力才是差距", "#主题1", 1)
+
+        with self.assertRaisesRegex(ValueError, "generic topic heading"):
+            validate_output(source, bad_output)
+
+    def test_validate_output_rejects_unmasked_custom_filler(self):
+        source = "00:01.000 - 00:03.000 说实话这个判断很关键\n"
+        output = "#判断很关键\n00:01.000 - 00:03.000 说实话这个判断很关键\n"
+
+        with self.assertRaisesRegex(ValueError, "custom_filler"):
+            validate_output(source, output, extra_fillers=("说实话",))
+
+    def test_validate_output_rejects_repeated_sentence_level_body(self):
+        source = (
+            "00:01.000 - 00:03.000 这个判断真的非常关键\n"
+            "00:04.000 - 00:06.000 这个判断真的非常关键\n"
+        )
+        output = (
+            "#判断很关键\n"
+            "00:01.000 - 00:03.000 这个判断真的非常关键\n"
+            "\n"
+            "#判断依然关键\n"
+            "00:04.000 - 00:06.000 这个判断真的非常关键\n"
+        )
+
+        with self.assertRaisesRegex(ValueError, "repeated sentence-level body"):
+            validate_output(source, output)
+
 
 class SliceArrangerCliTests(unittest.TestCase):
     def test_cli_render_matches_expected_fixture(self):
@@ -123,9 +183,11 @@ class SkillBundleSyncTests(unittest.TestCase):
             "references/output-contract.md",
             "references/style-guide.md",
             "references/filler-dictionary.md",
+            "references/sample-training.md",
             "assets/sample-transcript.md",
             "assets/good-examples.md",
             "assets/bad-examples.md",
+            "assets/custom-fillers.txt",
         ]
 
         for relative_path in synced_paths:

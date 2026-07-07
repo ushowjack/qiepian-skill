@@ -1,0 +1,6 @@
+interface:
+  display_name: "Qiepian Skill"
+  short_description: "Guides repeatable local video clipping workflows"
+  default_prompt: "Use $qiepian-skill to plan and execute a video clipping workflow."
+policy:
+  allow_implicit_invocation: true

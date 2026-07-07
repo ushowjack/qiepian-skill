@@ -1,13 +1,32 @@
-# Live Slice Input Template
+# 直播稿切片输入模板
 
-Use this shape when asking the skill to arrange a livestream transcript.
+让用户尽量按下面结构提供内容。唯一真正阻塞执行的是“直播稿”；其他字段缺失时使用保守默认值。
 
 ```text
 切片风格要求：
-[Describe the target rhythm, platform, duration, and editorial preference.]
+[平台/账号定位/目标观众/希望偏犀利还是偏解释/单条目标时长/期望切片数量]
+
+好样本文件：
+[可选，本地路径；没有则使用 skill 自带 assets/good-examples.md]
+
+坏样本文件：
+[可选，本地路径；没有则使用 skill 自带 assets/bad-examples.md]
+
+额外口癖词文件：
+[可选，本地路径；没有则使用 skill 自带 assets/custom-fillers.txt]
 
 直播稿：
-[Paste timestamped lines in START - END TEXT format.]
+[粘贴带时间戳的原文行，格式必须是 START - END 正文]
 ```
 
-The transcript body is source text. The final output may only mask body characters with ASCII `-`.
+## 输入要求
+
+- 直播稿必须是逐行时间戳文本，例如 `00:14.580 - 00:26.900 嗯我觉得这个地方其实特别关键`。
+- 时间戳和正文之间保留一个空格；正文会被视为源文本。
+- 最终输出只能把正文里的源字符替换成 ASCII `-`，不能改写、删字、加字、合并行或拆行。
+- 如果用户只给了一大段无时间戳文本，先要求用户提供带时间戳版本，或说明无法进行可校验切片。
+- 如果用户给了本地样本或词库路径，先读取这些文件；文件不存在时只询问这一项。
+
+## 默认目标
+
+没有额外说明时，默认输出“主题切片稿”，不是完整摘要，也不是罗列所有话题。优先选强结论、冲突、反常识、数据点、明确风险、决策规则和观众问题。

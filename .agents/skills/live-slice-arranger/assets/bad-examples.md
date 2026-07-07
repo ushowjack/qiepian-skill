@@ -1,6 +1,6 @@
 # Bad Examples
 
-Do not rewrite:
+## Bad: 改写原文
 
 ```text
 #判断力才是差距
@@ -9,7 +9,7 @@ Do not rewrite:
 
 The line above is invalid because it invents a rewritten sentence instead of masking source characters.
 
-Do not keep two cards with the same takeaway:
+## Bad: 同一个 takeaway 重复切
 
 ```text
 #AI风险要看资本开支
@@ -23,3 +23,15 @@ Do not keep two cards with the same takeaway:
 ```
 
 Both cards tell the viewer to watch cloud-capex growth. Keep the stronger card, or keep both only if one covers a different angle such as near-term earnings timing, cash-flow pressure, or depreciation pressure.
+
+## Bad: 罗列主题但没有短视频价值
+
+```text
+#主题1
+00:10.000 - 00:14.000 今天我们先看一下这个市场整体情况
+
+#主题2
+00:15.000 - 00:20.000 然后我们再讲一下这个行业最近发生了什么
+```
+
+为什么坏：标题泛化，选中行只是流程和铺垫，不是可传播的判断。

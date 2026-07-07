@@ -26,7 +26,7 @@ The model must not hand-write final transcript lines. It only creates a JSON pla
 python3 .agents/skills/live-slice-arranger/scripts/slice_arranger.py parse <input.txt>
 ```
 
-4. Use the parsed `line_id`, transcript body, and `mask_candidates` to create a high-recall JSON plan. Prefer more usable cards over only the top few highlights; repeated topic headings are allowed.
+4. Use the parsed `line_id`, transcript body, and `mask_candidates` to create a broad candidate pool, then cluster by real takeaway and remove weak/repetitive cards before writing the JSON plan. Prefer more usable cards over only the top few highlights, but repeat a topic only when the angle, evidence, or viewer action is materially different.
 5. Run render:
 
 ```bash

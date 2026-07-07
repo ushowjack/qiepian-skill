@@ -25,7 +25,7 @@ Use this mode when the user provides timestamped livestream, interview, or oral 
 
 1. Read `references/input-template.md`, `references/plan-schema.md`, `references/output-contract.md`, `references/style-guide.md`, and `references/filler-dictionary.md`.
 2. Parse the transcript with `python3 scripts/slice_arranger.py parse <input.txt>`.
-3. Use the parsed line records and filler candidates to create a high-recall JSON plan. Prefer more usable cards over only the top few highlights; repeated topic headings are allowed.
+3. Use the parsed line records and filler candidates to create a broad candidate pool, then cluster by real takeaway and remove weak/repetitive cards before writing the JSON plan. Prefer more usable cards over only the top few highlights, but repeat a topic only when the angle, evidence, or viewer action is materially different.
 4. Render final output with `python3 scripts/slice_arranger.py render <input.txt> <plan.json>`.
 5. Validate final output with `python3 scripts/slice_arranger.py validate <input.txt> <output.txt>`.
 6. Return only validated batch output unless validation fails.

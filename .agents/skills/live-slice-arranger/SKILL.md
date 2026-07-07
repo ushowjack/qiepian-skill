@@ -29,7 +29,7 @@ description: 当需要将带时间戳的直播、访谈或口播转写文本编�
 python3 <skill_dir>/scripts/slice_arranger.py parse <input.txt> --filler-file <custom-fillers.txt>
 ```
 
-5. 用解析出的 `line_id`、正文和 `mask_candidates` 建立候选池。先多抓候选，再按真实 takeaway 聚类，删除弱卡片、罗列式卡片和同一句重复卡片。只保留短视频有传播潜力的主题：强结论、冲突、反常识、明确风险、数据点、决策规则或观众正在问的问题。
+5. 用解析出的 `line_id`、正文、`semantic_fragments` 和 `mask_candidates` 建立候选池。先多抓候选，再按真实 takeaway 聚类，删除弱卡片、罗列式卡片、拼接后不通顺的片段和同一句重复卡片。只保留短视频有传播潜力的主题：强结论、冲突、反常识、明确风险、数据点、决策规则或观众正在问的问题。
 6. 写 JSON 计划前读取 `references/plan-schema.md`。每个切片必须写 `takeaway` 和 `selection_reason`；同一主题或标题重复时必须写 `repeat_reason`。
 7. 运行渲染：
 
@@ -47,8 +47,10 @@ python3 <skill_dir>/scripts/slice_arranger.py validate <input.txt> <output.txt> 
 
 ## 硬性约束
 
-- 只能按整行重排选中的时间戳行。
-- 不要拆分或合并时间戳行。
+- 不要把整行当作唯一单位；先识别每个时间戳范围内的语义片段，必要时结合上下行形成完整语句。
+- 可以用 `keep_fragments` 或 `keep_ranges` 拆分同一时间戳，并可重复使用同一时间戳的不同可见片段。
+- 同一时间戳不能重复输出同一可见片段。
+- 拼接后的可见文本必须通顺；如果不通顺，回到计划里替换片段、补相邻上下文、调整顺序或删除。
 - 时间戳文本必须完全复制源文本。
 - 正文编辑只能把源字符替换为 ASCII `-`。
 - 不要插入、删除、移动、规范化或改写正文字符。

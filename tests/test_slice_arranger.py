@@ -4,6 +4,7 @@ import sys
 import unittest
 
 from scripts.slice_arranger import (
+    detect_semantic_fragments,
     detect_fillers,
     load_extra_fillers,
     load_plan,
@@ -49,6 +50,19 @@ class SliceArrangerTests(unittest.TestCase):
         self.assertEqual(candidates[0].text, "说实话")
         self.assertEqual(candidates[0].kind, "custom_filler")
 
+    def test_detect_semantic_fragments_splits_condition_and_conclusion(self):
+        text = "宏观上指标开始变红，这个时候行情真的是要非常非常警惕了。"
+
+        fragments = detect_semantic_fragments(text)
+
+        self.assertEqual(
+            [(fragment.fragment_id, fragment.start, fragment.end, fragment.text, fragment.kind) for fragment in fragments],
+            [
+                ("F001", 0, 10, "宏观上指标开始变红，", "condition"),
+                ("F002", 10, 28, "这个时候行情真的是要非常非常警惕了。", "risk"),
+            ],
+        )
+
     def test_detect_fillers_does_not_treat_e_as_part_of_words(self):
         text = "社会消费品零售总额同比增长，金额不低，额，这句有口癖"
 
@@ -90,11 +104,119 @@ class SliceArrangerTests(unittest.TestCase):
 
         self.assertEqual(output, expected)
 
+    def test_render_output_allows_repeated_line_with_different_keep_ranges(self):
+        source = "46:41.025 - 46:43.905 宏观上指标开始变红，这个时候行情真的是要非常非常警惕了。\n"
+        body = "宏观上指标开始变红，这个时候行情真的是要非常非常警惕了。"
+        condition_end = body.index("这")
+        plan = {
+            "clips": [
+                {
+                    "title": "指标变红要警惕",
+                    "takeaway": "宏观指标变红时行情要警惕",
+                    "selection_reason": "同一行里有条件和结论两个语义片段",
+                    "items": [
+                        {"line_id": "L000001", "role": "hook", "keep_ranges": [[condition_end, len(body)]]},
+                        {"line_id": "L000001", "role": "support", "keep_ranges": [[0, condition_end]]},
+                    ],
+                }
+            ]
+        }
+
+        output = render_output(source, plan)
+
+        self.assertEqual(
+            output,
+            "#指标变红要警惕\n"
+            "46:41.025 - 46:43.905 ----------这个时候行情真的是要非常非常警惕了。\n"
+            "46:41.025 - 46:43.905 宏观上指标开始变红，------------------\n",
+        )
+
+    def test_render_output_rejects_duplicate_same_line_fragment(self):
+        source = "46:41.025 - 46:43.905 宏观上指标开始变红，这个时候行情真的是要非常非常警惕了。\n"
+        plan = {
+            "clips": [
+                {
+                    "title": "指标变红要警惕",
+                    "takeaway": "宏观指标变红时行情要警惕",
+                    "selection_reason": "重复同一个片段应该被拒绝",
+                    "items": [
+                        {"line_id": "L000001", "role": "hook", "keep_ranges": [[0, 11]]},
+                        {"line_id": "L000001", "role": "support", "keep_ranges": [[0, 11]]},
+                    ],
+                }
+            ]
+        }
+
+        with self.assertRaisesRegex(ValueError, "duplicate line fragment"):
+            render_output(source, plan)
+
+    def test_render_output_keeps_semantic_fragments_by_id(self):
+        source = "46:41.025 - 46:43.905 宏观上指标开始变红，这个时候行情真的是要非常非常警惕了。\n"
+        plan = {
+            "clips": [
+                {
+                    "title": "行情要警惕",
+                    "takeaway": "指标变红后行情要警惕",
+                    "selection_reason": "使用 parse 暴露的语义片段 ID 保留结论",
+                    "items": [{"line_id": "L000001", "role": "hook", "keep_fragments": ["F002"]}],
+                }
+            ]
+        }
+
+        output = render_output(source, plan)
+
+        self.assertEqual(
+            output,
+            "#行情要警惕\n"
+            "46:41.025 - 46:43.905 ----------这个时候行情真的是要非常非常警惕了。\n",
+        )
+
     def test_validate_output_accepts_rendered_output(self):
         source = (FIXTURES / "live-slice-basic-input.txt").read_text(encoding="utf-8")
         output = (FIXTURES / "live-slice-basic-expected.txt").read_text(encoding="utf-8")
 
         validate_output(source, output)
+
+    def test_validate_output_allows_repeated_timestamp_with_different_fragments(self):
+        source = "46:41.025 - 46:43.905 宏观上指标开始变红，这个时候行情真的是要非常非常警惕了。\n"
+        output = (
+            "#指标变红要警惕\n"
+            "46:41.025 - 46:43.905 ----------这个时候行情真的是要非常非常警惕了。\n"
+            "46:41.025 - 46:43.905 宏观上指标开始变红，------------------\n"
+        )
+
+        validate_output(source, output)
+
+    def test_validate_output_rejects_repeated_timestamp_same_fragment(self):
+        source = "46:41.025 - 46:43.905 宏观上指标开始变红，这个时候行情真的是要非常非常警惕了。\n"
+        output = (
+            "#指标变红要警惕\n"
+            "46:41.025 - 46:43.905 宏观上指标开始变红，------------------\n"
+            "46:41.025 - 46:43.905 宏观上指标开始变红，------------------\n"
+        )
+
+        with self.assertRaisesRegex(ValueError, "duplicate timestamp fragment"):
+            validate_output(source, output)
+
+    def test_validate_output_allows_context_across_adjacent_lines(self):
+        source = (
+            "00:01.000 - 00:03.000 如果宏观指标开始变红，\n"
+            "00:03.000 - 00:05.000 这个时候行情真的是要非常非常警惕了。\n"
+        )
+        output = (
+            "#指标变红要警惕\n"
+            "00:01.000 - 00:03.000 如果宏观指标开始变红，\n"
+            "00:03.000 - 00:05.000 这个时候行情真的是要非常非常警惕了。\n"
+        )
+
+        validate_output(source, output)
+
+    def test_validate_output_rejects_low_coherence_fragment(self):
+        source = "00:03.000 - 00:05.000 这个时候行情真的是要非常非常警惕了。\n"
+        output = "#指标变红要警惕\n00:03.000 - 00:05.000 这个时候行情真的是要非常非常警惕了。\n"
+
+        with self.assertRaisesRegex(ValueError, "low coherence score"):
+            validate_output(source, output)
 
     def test_validate_output_rejects_unicode_dash_in_body(self):
         source = (FIXTURES / "live-slice-basic-input.txt").read_text(encoding="utf-8")
@@ -181,6 +303,18 @@ class SliceArrangerCliTests(unittest.TestCase):
         )
 
         self.assertEqual(completed.stdout, expected)
+
+    def test_cli_parse_outputs_semantic_fragments(self):
+        input_path = FIXTURES / "live-slice-basic-input.txt"
+
+        completed = subprocess.run(
+            [sys.executable, "scripts/slice_arranger.py", "parse", str(input_path)],
+            check=True,
+            text=True,
+            capture_output=True,
+        )
+
+        self.assertIn('"semantic_fragments"', completed.stdout)
 
     def test_cli_validate_accepts_expected_fixture(self):
         input_path = FIXTURES / "live-slice-basic-input.txt"

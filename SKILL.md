@@ -20,7 +20,7 @@ description: 直播稿、访谈稿和口播稿的短视频切片选稿与改稿�
 1. 读取 `references/input-template.md`，确认用户给了准确的带时间戳直播稿；如果缺少直播稿，只询问这一项。
 2. 读取 `references/style-guide.md`、`references/filler-dictionary.md`、`references/sample-training.md`，以及默认好/坏样本 `assets/good-examples.md`、`assets/bad-examples.md`。如果用户指定本地样本或额外口癖词文件，也要读取并优先使用。
 3. 用 `python3 scripts/slice_arranger.py parse <input.txt> --filler-file <custom-fillers.txt>` 解析直播稿。没有用户词库时，使用 `assets/custom-fillers.txt`。
-4. 使用解析出的行记录和遮罩候选，先建立较宽候选池，再按真实 takeaway 聚类。写入 JSON 计划前移除弱卡片、罗列式卡片、口水词过多卡片和同一句重复卡片；只保留短视频有传播潜力的主题。
+4. 使用解析出的行记录、语义片段和遮罩候选，先建立较宽候选池，再按真实 takeaway 聚类。写入 JSON 计划前移除弱卡片、罗列式卡片、拼接后不通顺的片段、口水词过多卡片和同一句重复卡片；只保留短视频有传播潜力的主题。
 5. 写计划前读取 `references/plan-schema.md`。每个切片必须有 `takeaway` 和 `selection_reason`；同主题或同标题重复时必须有 `repeat_reason`。
 6. 用 `python3 scripts/slice_arranger.py render <input.txt> <plan.json>` 渲染最终输出。
 7. 用 `python3 scripts/slice_arranger.py validate <input.txt> <output.txt> --filler-file <custom-fillers.txt>` 校验最终输出。
@@ -32,6 +32,7 @@ description: 直播稿、访谈稿和口播稿的短视频切片选稿与改稿�
 
 - 用户给原始视频或音频但没有转写文本时，只要求补充带时间戳的转写稿，不处理媒体文件。
 - 选稿优先看真实 takeaway：强结论、冲突、反常识、明确风险、数据点、决策规则或观众正在问的问题。
+- 不要把整行当作唯一单位；可以在同一时间戳内拆分不同语义片段并重新排序，但最终正文仍只能来自源字符和 ASCII `-`。
 - 改稿只通过 JSON 计划和脚本渲染完成，最终转写正文只能用 ASCII `-` 遮罩源字符。
 - 校验不通过时修改计划并重新渲染；不要手写最终输出。
 

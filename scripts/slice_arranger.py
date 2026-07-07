@@ -19,6 +19,8 @@ GENERIC_TITLE_RE = re.compile(r"^(主题名?|片段|切片|观点|重点|总结)
 MIN_SOURCE_LINES_FOR_COVERAGE_GATE = 10
 MIN_NORMALIZED_BODY_LENGTH_FOR_DUPLICATE_GATE = 8
 DEFAULT_MAX_LINES_PER_CLIP = 8
+MIN_VISIBLE_FRAGMENT_LENGTH_FOR_COHERENCE = 6
+COHERENCE_SUGGESTION = "replace fragment, add adjacent context, reorder fragments, or delete weak fragment"
 
 FILLERS: dict[str, tuple[str, ...]] = {
     "hard_filler": (
@@ -63,6 +65,15 @@ class TranscriptLine:
 
 @dataclass(frozen=True)
 class MaskCandidate:
+    start: int
+    end: int
+    text: str
+    kind: str
+
+
+@dataclass(frozen=True)
+class SemanticFragment:
+    fragment_id: str
     start: int
     end: int
     text: str
@@ -160,6 +171,62 @@ def detect_fillers(text: str, extra_terms: tuple[str, ...] = ()) -> list[MaskCan
     return candidates
 
 
+def detect_semantic_fragments(text: str) -> list[SemanticFragment]:
+    fragments: list[SemanticFragment] = []
+    for start, end in _semantic_fragment_ranges(text):
+        fragment_text = text[start:end]
+        if len(_normalize_for_fragment_text(fragment_text)) < 2:
+            continue
+        fragments.append(
+            SemanticFragment(
+                fragment_id=f"F{len(fragments) + 1:03d}",
+                start=start,
+                end=end,
+                text=fragment_text,
+                kind=_classify_semantic_fragment(fragment_text),
+            )
+        )
+    return fragments
+
+
+def _semantic_fragment_ranges(text: str) -> list[tuple[int, int]]:
+    ranges: list[tuple[int, int]] = []
+    start = 0
+    for index, char in enumerate(text):
+        if char in "，。！？；,.!?;":
+            end = index + 1
+            if start < end:
+                ranges.append((start, end))
+            start = end
+    if start < len(text):
+        ranges.append((start, len(text)))
+
+    if not ranges:
+        ranges = [(0, len(text))]
+    return ranges
+
+
+def _classify_semantic_fragment(text: str) -> str:
+    visible = _normalize_for_fragment_text(text)
+    if re.search(r"\d|%|％", visible):
+        return "data"
+    if any(term in visible for term in ("如果", "一旦", "只要", "当", "开始", "出现", "变红", "拐点")):
+        return "condition"
+    if any(term in visible for term in ("但是", "不过", "只是", "反而", "然而")):
+        return "contrast"
+    if any(term in visible for term in ("风险", "警惕", "小心", "担心", "压力", "不乐观")):
+        return "risk"
+    if any(term in visible for term in ("关注", "观察", "看一下", "查一下", "记一下", "要去")):
+        return "action"
+    if any(term in visible for term in ("不是", "就是", "意味着", "说明", "结论", "核心")):
+        return "claim"
+    return "context"
+
+
+def _normalize_for_fragment_text(text: str) -> str:
+    return re.sub(r"[\s\-\，。！？；,.!?;:：、]+", "", text)
+
+
 def load_plan(raw_json: str) -> dict[str, Any]:
     try:
         plan = json.loads(raw_json)
@@ -240,6 +307,46 @@ def _normalize_ranges(raw_ranges: Any, text_length: int) -> list[tuple[int, int]
     return normalized
 
 
+def _mask_ranges_from_keep_ranges(keep_ranges: list[tuple[int, int]], text_length: int) -> list[tuple[int, int]]:
+    mask_ranges: list[tuple[int, int]] = []
+    cursor = 0
+    for start, end in keep_ranges:
+        if cursor < start:
+            mask_ranges.append((cursor, start))
+        cursor = end
+    if cursor < text_length:
+        mask_ranges.append((cursor, text_length))
+    return mask_ranges
+
+
+def _ranges_for_item(raw_item: dict[str, Any], record: TranscriptLine) -> list[tuple[int, int]]:
+    has_mask_ranges = raw_item.get("mask_ranges") is not None
+    has_keep_ranges = raw_item.get("keep_ranges") is not None
+    has_keep_fragments = raw_item.get("keep_fragments") is not None
+    if sum([has_mask_ranges, has_keep_ranges, has_keep_fragments]) > 1:
+        raise ValueError("clip item must use only one of mask_ranges, keep_ranges, or keep_fragments")
+    if has_keep_ranges:
+        keep_ranges = _normalize_ranges(raw_item.get("keep_ranges"), len(record.text))
+        return _mask_ranges_from_keep_ranges(keep_ranges, len(record.text))
+    if has_keep_fragments:
+        keep_ranges = _keep_ranges_from_fragment_ids(raw_item.get("keep_fragments"), record.text)
+        return _mask_ranges_from_keep_ranges(keep_ranges, len(record.text))
+    return _normalize_ranges(raw_item.get("mask_ranges", []), len(record.text))
+
+
+def _keep_ranges_from_fragment_ids(raw_fragment_ids: Any, text: str) -> list[tuple[int, int]]:
+    if not isinstance(raw_fragment_ids, list) or not raw_fragment_ids:
+        raise ValueError("keep_fragments must be a non-empty array")
+    fragment_lookup = {fragment.fragment_id: fragment for fragment in detect_semantic_fragments(text)}
+    ranges: list[tuple[int, int]] = []
+    for raw_fragment_id in raw_fragment_ids:
+        if not isinstance(raw_fragment_id, str) or raw_fragment_id not in fragment_lookup:
+            raise ValueError(f"unknown semantic fragment id: {raw_fragment_id!r}")
+        fragment = fragment_lookup[raw_fragment_id]
+        ranges.append((fragment.start, fragment.end))
+    return _normalize_ranges([[start, end] for start, end in ranges], len(text))
+
+
 def _render_body(text: str, ranges: list[tuple[int, int]]) -> str:
     chars = list(text)
     for start, end in ranges:
@@ -252,7 +359,7 @@ def render_output(source_text: str, plan: dict[str, Any]) -> str:
     validate_plan(plan)
     records = _records_by_id(source_text)
     lines: list[str] = []
-    used_ids: set[str] = set()
+    used_fragments: set[tuple[str, str]] = set()
 
     for raw_clip in plan["clips"]:
         if not isinstance(raw_clip, dict):
@@ -272,13 +379,15 @@ def render_output(source_text: str, plan: dict[str, Any]) -> str:
             line_id = raw_item.get("line_id")
             if not isinstance(line_id, str) or line_id not in records:
                 raise ValueError(f"unknown line_id: {line_id!r}")
-            if line_id in used_ids:
-                raise ValueError(f"duplicate line_id: {line_id}")
-            used_ids.add(line_id)
 
             record = records[line_id]
-            ranges = _normalize_ranges(raw_item.get("mask_ranges", []), len(record.text))
+            ranges = _ranges_for_item(raw_item, record)
             body = _render_body(record.text, ranges)
+            visible_key = _normalize_for_duplicate_gate(_visible_body(body), ())
+            fragment_key = (line_id, visible_key)
+            if visible_key and fragment_key in used_fragments:
+                raise ValueError(f"duplicate line fragment: {line_id}")
+            used_fragments.add(fragment_key)
             lines.append(f"{record.timestamp} {body}")
 
     return "\n".join(lines) + "\n"
@@ -300,7 +409,7 @@ def validate_output(
     clips: list[tuple[str, list[OutputItem]]] = []
     current_title: str | None = None
     current_items: list[OutputItem] = []
-    used_timestamps: set[str] = set()
+    used_timestamp_fragments: set[tuple[str, str]] = set()
 
     for raw_line in output_text.splitlines():
         if not raw_line:
@@ -324,11 +433,13 @@ def validate_output(
 
         timestamp = match.group("timestamp")
         body = match.group("text")
-        if timestamp in used_timestamps:
-            raise ValueError(f"duplicate timestamp line in output: {timestamp}")
-        used_timestamps.add(timestamp)
 
         source_body = _matching_source_body(source_lookup, timestamp, body)
+        visible_key = _normalize_for_duplicate_gate(_visible_body(body), extra_fillers)
+        timestamp_fragment_key = (timestamp, visible_key)
+        if visible_key and timestamp_fragment_key in used_timestamp_fragments:
+            raise ValueError(f"duplicate timestamp fragment in output: {timestamp}")
+        used_timestamp_fragments.add(timestamp_fragment_key)
         current_items.append(OutputItem(current_title, timestamp, body, source_body))
 
     if not clips:
@@ -358,6 +469,7 @@ def validate_output(
         max_soft_filler_ratio=max_soft_filler_ratio,
     )
     _validate_duplicate_sentences(selected_items, extra_fillers=extra_fillers)
+    _validate_stitched_coherence(clips)
 
 
 def _matching_source_body(source_lookup: dict[str, list[str]], timestamp: str, body: str) -> str:
@@ -434,6 +546,59 @@ def _validate_duplicate_sentences(items: list[OutputItem], *, extra_fillers: tup
         seen[normalized] = item
 
 
+def _validate_stitched_coherence(clips: list[tuple[str, list[OutputItem]]]) -> None:
+    for title, items in clips:
+        issue = _coherence_issue_for_items(items)
+        if issue is not None:
+            score, reason = issue
+            raise ValueError(
+                f"low coherence score in clip {title!r}: {score}/100, {reason}; "
+                f"suggestion: {COHERENCE_SUGGESTION}"
+            )
+
+
+def _coherence_issue_for_items(items: list[OutputItem]) -> tuple[int, str] | None:
+    visible_parts = [_visible_body(item.body).strip() for item in items]
+    visible_parts = [part for part in visible_parts if part]
+    if not visible_parts:
+        return (0, "no visible text remains")
+
+    joined = "".join(visible_parts)
+    normalized_joined = _normalize_for_fragment_text(joined)
+    if len(normalized_joined) < MIN_VISIBLE_FRAGMENT_LENGTH_FOR_COHERENCE:
+        return (35, "visible text is too short to form a useful sentence")
+
+    if _has_dangling_leading_context(visible_parts, normalized_joined):
+        return (45, "fragment starts with contextual wording but no condition or prior context is present")
+
+    for part in visible_parts:
+        normalized_part = _normalize_for_fragment_text(part)
+        if _ends_with_dangling_connector(normalized_part):
+            return (50, f"fragment ends with a dangling connector: {part!r}")
+        if _is_weak_connector_fragment(normalized_part):
+            return (40, f"fragment only contains connector context: {part!r}")
+    return None
+
+
+def _has_dangling_leading_context(visible_parts: list[str], normalized_joined: str) -> bool:
+    has_condition_context = any(term in normalized_joined for term in ("如果", "当", "一旦", "只要", "出现", "开始", "变红", "拐点"))
+    if has_condition_context:
+        return False
+    for part in visible_parts:
+        normalized_part = _normalize_for_fragment_text(part)
+        if normalized_part.startswith(("这个时候", "那时候", "时候")):
+            return True
+    return False
+
+
+def _ends_with_dangling_connector(text: str) -> bool:
+    return text.endswith(("因为", "如果", "当", "一旦", "只要", "所以", "然后", "但是", "不过", "其中", "一方面", "另一方面"))
+
+
+def _is_weak_connector_fragment(text: str) -> bool:
+    return text in {"所以", "然后", "但是", "不过", "其中", "一方面", "另一方面", "这个时候", "那时候", "时候"}
+
+
 def _normalize_for_duplicate_gate(text: str, extra_fillers: tuple[str, ...]) -> str:
     normalized = text
     for term, _kind in _filler_entries(extra_fillers):
@@ -490,6 +655,7 @@ def _records_as_json(records: list[TranscriptLine], extra_terms: tuple[str, ...]
     for record in records:
         item = asdict(record)
         item["mask_candidates"] = [asdict(candidate) for candidate in detect_fillers(record.text, extra_terms)]
+        item["semantic_fragments"] = [asdict(fragment) for fragment in detect_semantic_fragments(record.text)]
         payload.append(item)
     return json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
 

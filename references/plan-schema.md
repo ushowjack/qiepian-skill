@@ -16,6 +16,16 @@
           "line_id": "L000001",
           "role": "hook",
           "mask_ranges": [[0, 1]]
+        },
+        {
+          "line_id": "L000001",
+          "role": "support",
+          "keep_ranges": [[10, 28]]
+        },
+        {
+          "line_id": "L000001",
+          "role": "risk",
+          "keep_fragments": ["F002"]
         }
       ]
     }
@@ -24,12 +34,59 @@
 ```
 
 - `line_id` 必须来自 `scripts/slice_arranger.py parse`。
-- `mask_ranges` 是正文偏移量，从 0 开始，左闭右开：`[start, end)`。
+- `mask_ranges` 是要遮罩的正文偏移量，从 0 开始，左闭右开：`[start, end)`。
+- `keep_ranges` 是要保留的正文偏移量，渲染器会自动遮罩其余字符。
+- `keep_fragments` 是要保留的语义片段 ID，来自 `parse` 输出里的 `semantic_fragments`。
+- 同一个 item 只能使用 `mask_ranges`、`keep_ranges`、`keep_fragments` 三者之一。
 - 模型不得手写最终转写行。
 - `takeaway` 和 `selection_reason` 是必填字段，用来阻止“看到一个主题就切一个”的罗列式输出。
 - `title` 不需要唯一。只有当选中行提供了实质不同的角度时，才允许重复主题或重复标题。
 - 如果 `title` 或 `repeat_group` 重复，必须填写 `repeat_reason`。
-- 除非渲染器改为支持有意复用，否则计划中的每个 `line_id` 都必须唯一。
+- 同一个 `line_id` 可以在同一条或不同切片里重复使用，但每次必须保留不同语义片段；不能重复使用同一可见片段。
+
+## 语义片段优先
+
+`parse` 会为每一行输出 `semantic_fragments`。这些片段是选稿和重排的基本单位，不要把整行当作唯一单位。
+
+```json
+{
+  "line_id": "L000001",
+  "timestamp": "46:41.025 - 46:43.905",
+  "text": "宏观上指标开始变红，这个时候行情真的是要非常非常警惕了。",
+  "semantic_fragments": [
+    {
+      "fragment_id": "F001",
+      "start": 0,
+      "end": 10,
+      "text": "宏观上指标开始变红，",
+      "kind": "condition"
+    },
+    {
+      "fragment_id": "F002",
+      "start": 10,
+      "end": 28,
+      "text": "这个时候行情真的是要非常非常警惕了。",
+      "kind": "risk"
+    }
+  ]
+}
+```
+
+允许把一句话拆成多次使用同一时间戳，例如先放结论，再放条件：
+
+```json
+{
+  "title": "指标变红要警惕",
+  "takeaway": "宏观指标变红时行情要警惕",
+  "selection_reason": "同一时间戳内同时有条件和结论，拆开后 hook 更强",
+  "items": [
+    {"line_id": "L000001", "role": "hook", "keep_fragments": ["F002"]},
+    {"line_id": "L000001", "role": "support", "keep_fragments": ["F001"]}
+  ]
+}
+```
+
+如果 `semantic_fragments` 过粗，可以使用 `keep_ranges` 精确保留更小片段；但最终仍然必须通过校验，不能出现只剩半句话的低连贯片段。
 
 ## 选题流程
 
@@ -48,3 +105,4 @@
 4. 只有 takeaway 不同时，才保留同一大主题下的多个候选。
 5. 删除只是在重复铺垫、免责声明、转场或“这很重要”的候选。
 6. 如果候选只能证明该主题在转写稿里出现过，而不能成为短视频卡片，也删除。
+7. 私下检查拼接后的可见文本是否通顺；如果低连贯，优先替换片段、补相邻上下文、调整顺序，仍不通顺就删除。

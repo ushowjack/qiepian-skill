@@ -12,3 +12,7 @@ build/
 tmp/
 clips/
 exports/
+
+# 本地规划和代理流程文档，只保留在本机。
+.scratch/
+docs/
